@@ -1,0 +1,60 @@
+name: Generate website image previews
+on:
+  push:
+    branches: [build-image-previews-96d7beb]
+    paths: [.github/workflows/generate-image-previews.yml]
+permissions:
+  contents: write
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build display-size WebP images
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/images"
+          "$RUNNER_TEMP/images/bin/pip" install Pillow
+          "$RUNNER_TEMP/images/bin/python" - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+          from hashlib import sha256
+          from PIL import Image, ImageOps
+          import json
+          import re
+          
+          output = Path("web-images")
+          output.mkdir(exist_ok=True)
+          jobs = set()
+          page = Path("portfolio.html").read_text()
+          items = json.loads(re.search(r"const portfolioItems = (\[.*?\n\]);", page, re.S)[1])
+          jobs.update((item["image"], 600, "card", 74) for item in items)
+          slides = re.findall(r'<div class="hero-slide(?: active)?">\s*<img src="([^"]+)"', Path("index.html").read_text())
+          for slide in slides:
+              jobs.update([(slide, 800, "hero", 78), (slide, 1680, "hero", 80)])
+          for page in ["services.html", "about.html"]:
+              sources = re.findall(r'<img src="(\./portfolio-images/[^"]+)"', Path(page).read_text())
+              jobs.update((source, 1280 if i == 0 else 900, "section", 77) for i, source in enumerate(sources))
+          jobs.add(("./logo.png", 320, "logo", 90))
+          
+          def render(job):
+              source, width, kind, quality = job
+              with Image.open(source) as image:
+                  oriented = ImageOps.exif_transpose(image)
+                  width = min(oriented.width, width)
+                  height = max(1, round(width * oriented.height / oriented.width))
+                  key = sha256(source.encode()).hexdigest()[:14]
+                  resized = oriented.resize((width, height), Image.Resampling.LANCZOS)
+                  resized.save(output / f"{kind}-{key}-{width}.webp", "WEBP", quality=quality, method=4)
+          with ThreadPoolExecutor(4) as pool:
+              list(pool.map(render, jobs))
+          assert len(items) == 437 and len(slides) == 12 and len(list(output.glob("*.webp"))) == 469
+          PY
+      - name: Save generated images on the build branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web-images/
+          git commit -m "Generate display-size WebP assets from original renders"
+          git push origin HEAD:build-image-previews-96d7beb
