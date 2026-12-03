@@ -628,19 +628,34 @@
         <div class="search-box">
           <input type="text" id="searchInput" placeholder="Search project, category or keywords..." />
         </div>
-        <div class="results-count" id="resultsCount">0 projects</div>
+        <div class="results-count" id="resultsCount">0 views</div>
       </div>
 
       <div class="filter" id="filterButtons">
         <button class="active" data-filter="all">All</button>
-        <button data-filter="residential">Residential</button>
-        <button data-filter="commercial">Commercial</button>
-        <button data-filter="office">Offices</button>
+        <button data-filter="Apartments">Apartments</button>
+        <button data-filter="Bathroom Interiors">Bathroom Interiors</button>
+        <button data-filter="Classic Interiors">Classic Interiors</button>
+        <button data-filter="Commercial Elevations">Commercial Elevations</button>
+        <button data-filter="Commercial Interiors">Commercial Interiors</button>
+        <button data-filter="Education">Education</button>
+        <button data-filter="Farmhouses">Farmhouses</button>
+        <button data-filter="Feature Walls">Feature Walls</button>
+        <button data-filter="Hospitals">Hospitals</button>
+        <button data-filter="House Interiors">House Interiors</button>
         <button data-filter="Interiors">Interiors</button>
-        <button data-filter="institution">Institutions</button>
-        <button data-filter="masjid">Masjid</button>
-        <button data-filter="landscape">Landscaping</button>
-        <button data-filter="planning">Town Planning</button>
+        <button data-filter="Islamic Centers">Islamic Centers</button>
+        <button data-filter="Kitchen Interiors">Kitchen Interiors</button>
+        <button data-filter="Lounge Interiors">Lounge Interiors</button>
+        <button data-filter="Marquee">Marquee</button>
+        <button data-filter="Masjids">Masjids</button>
+        <button data-filter="Monuments">Monuments</button>
+        <button data-filter="Office Elevations">Office Elevations</button>
+        <button data-filter="Office Interiors">Office Interiors</button>
+        <button data-filter="Parks">Parks</button>
+        <button data-filter="Pools">Pools</button>
+        <button data-filter="Residential Elevations">Residential Elevations</button>
+        <button data-filter="Society Gates">Society Gates</button>
       </div>
     </div>
   </div>
@@ -670,1137 +685,3752 @@
 
   <script>
     const portfolioItems = [
-      {
-        title: "Apartment Exterior 01",
-        category: "residential",
-        image: "./Appartments/apartment elevation design (1).jpg",
-        description: "Balanced residential elevation with refined facade proportions and modern finish.",
-        tags: ["Exterior", "Residential", "Facade"]
-      },
-      {
-        title: "Apartment Exterior 01",
-  category: "residential",
-  image: "./Appartments/apartment elevation design (1).png",
-  description: "Apartment exterior concept.",
-  tags: ["Residential", "Apartment"]
-},
-{
-  title: "Apartment Exterior 03",
-  category: "residential",
-  image: "./Appartments/apartment elevation design (3).png",
-  description: "Apartment exterior concept.",
-  tags: ["Residential", "Apartment"]
-},
-{
-  title: "Apartment Exterior 05",
-  category: "residential",
-  image: "./Appartments/apartment elevation design (5).png",
-  description: "Apartment exterior concept.",
-  tags: ["Residential", "Apartment"]
-},
-{
-  title: "Apartment Exterior 07",
-  category: "residential",
-  image: "./Appartments/apartment elevation design (7).png",
-  description: "Apartment exterior concept.",
-  tags: ["Residential", "Apartment"]
-},
-{
-        title: "Farm House Concept 01",
-        category: "residential",
-        image: "./farm house/farmhouse elevation design (1).jpg",
-        description: "Luxury farmhouse concept with calm language, spacious frontage and premium detailing.",
-        tags: ["Farm House", "Luxury", "Exterior"]
-      },
-      {
-        title: "Farm House Concept 02",
-        category: "residential",
-        image: "./farm house/farmhouse elevation design (2).jpg",
-        description: "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "model house elevation",
-        category: "residential",
-        image: "./model house elevation (1).png",
-        description: "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "model house elevation",
-        category: "residential",
-        image: "./house elevation design 1n.png",
-        description: "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "model house elevation",
-        category: "residential",
-        image: "./house elevation design 4n.png",
-        description: "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "house elevation",
-        category: "residential",
-        image: "./elevation design.jpg",
-        description: "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "house elevation",
-        category: "residential",
-        image: "./house elevation design.png",
-        description: "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation.jpg",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Masjid", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation.png",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevatio-3.png",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation-01.jpg",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation 04(2).png",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation 05 (2).png",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation 05 (3).png",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation 05 (4).png",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation 05 (1).png",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation 03.png",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation design.jpg",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "masjid elevation",
-        category: "masjid",
-        image: "./masjid elevation design-2.jpg",
-        description: "Elegant masjid design focused on openness, comfort and clean architectural lines.",
-        tags: ["Residence", "Farmhouse", "Concept"]
-      },
-      {
-        title: "Commercial Plaza Elevation",
-        category: "commercial",
-        image: "./Commercial Plaza Elevation.png",
-        description: "Contemporary commercial plaza frontage with strong visual identity.",
-        tags: ["Commercial", "Plaza", "Elevation"]
-      },
-      {
-        title: "Commercial Elevation 01 JPG",
-        category: "commercial",
-        image: "./commercial elevation design (1).jpg",
-        description: "Commercial elevation concept with modern facade treatment.",
-        tags: ["Commercial", "Exterior", "Facade"]
-      },
-      {
-        title: "Commercial Elevation 01 PNG",
-        category: "commercial",
-        image: "./commercial elevation design (1).png",
-        description: "Commercial elevation concept in alternate render format.",
-        tags: ["Commercial", "Elevation", "Render"]
-      },
-      {
-        title: "Commercial Elevation 02 JPG",
-        category: "commercial",
-        image: "./commercial elevation design (2).jpg",
-        description: "Business frontage designed with simple and bold proportions.",
-        tags: ["Commercial", "Building", "Exterior"]
-      },
-      {
-        title: "Commercial Elevation 02 PNG",
-        category: "commercial",
-        image: "./commercial elevation design (2).png",
-        description: "Commercial elevation with clean geometry and sharp form.",
-        tags: ["Commercial", "Modern", "Facade"]
-      },
-      {
-        title: "Commercial Elevation 03 JPG",
-        category: "commercial",
-        image: "./commercial elevation design (3).jpg",
-        description: "Contemporary facade concept for commercial architecture.",
-        tags: ["Commercial", "Architecture", "Frontage"]
-      },
-      {
-        title: "Commercial Elevation 03 PNG",
-        category: "commercial",
-        image: "./commercial elevation design (3).png",
-        description: "Alternate commercial elevation render with balanced massing.",
-        tags: ["Commercial", "Exterior", "Render"]
-      },
-      {
-        title: "Commercial Elevation 04 JPG",
-        category: "commercial",
-        image: "./commercial elevation design (4).jpg",
-        description: "Refined business building frontage with premium appeal.",
-        tags: ["Commercial", "Premium", "Exterior"]
-      },
-      {
-        title: "Commercial Elevation 05 JPG",
-        category: "commercial",
-        image: "./commercial elevation design (5).JPG",
-        description: "Commercial architectural concept with distinct visual rhythm.",
-        tags: ["Commercial", "Concept", "Facade"]
-      },
-      {
-        title: "Commercial Elevation 05 PNG",
-        category: "commercial",
-        image: "./commercial elevation design (5).png",
-        description: "Rendered elevation view for a modern business building.",
-        tags: ["Commercial", "Render", "Elevation"]
-      },
-      {
-        title: "Commercial Elevation 06 PNG",
-        category: "commercial",
-        image: "./commercial elevation design (6).png",
-        description: "Commercial exterior showing modern frontage composition.",
-        tags: ["Commercial", "Modern", "Exterior"]
-      },
-      {
-        title: "Commercial Elevation 07 PNG",
-        category: "commercial",
-        image: "./commercial elevation design (7).png",
-        description: "Facade concept focused on clean lines and clarity.",
-        tags: ["Commercial", "Facade", "Design"]
-      },
-      {
-        title: "Commercial Elevation 08 PNG",
-        category: "commercial",
-        image: "./commercial elevation design (8).png",
-        description: "Commercial design rendered with clear massing and proportion.",
-        tags: ["Commercial", "Architecture", "Render"]
-      },
-      {
-        title: "Commercial Elevation 09 PNG",
-        category: "commercial",
-        image: "./commercial elevation design (9).png",
-        description: "Professional commercial frontage with modern design language.",
-        tags: ["Commercial", "Frontage", "Modern"]
-      },
-      {
-        title: "Commercial Elevation 10 PNG",
-        category: "commercial",
-        image: "./commercial elevation design (10).png",
-        description: "Commercial concept designed for a strong urban presence.",
-        tags: ["Commercial", "Urban", "Exterior"]
-      },
-      {
-        title: "Feature Wall 01",
-        category: "commercial",
-        image: "./Feature Walls/feature wall elevation design (1).jpg",
-        description: "Creative feature wall concept for branded interior spaces.",
-        tags: ["Commercial", "Interior", "Feature Wall"]
-      },
-      {
-        title: "Feature Wall 02",
-        category: "commercial",
-        image: "./Feature Walls/feature wall elevation design (2).jpg",
-        description: "Premium interior wall treatment for a stronger, more memorable client experience.",
-        tags: ["Interior", "Wall", "Modern"]
-      },
-      {
-        title: "Monument design",
-        category: "commercial",
-        image: "./monument design (1).png",
-        description: "Premium monument design for a stronger, more memorable client experience.",
-        tags: ["Interior", "Monument", "Modern"]
-      },
-      {
-        title: "Monument design",
-        category: "commercial",
-        image: "./monument design (2).png",
-        description: "Premium monument design for a stronger, more memorable client experience.",
-        tags: ["Interior", "Monument", "Modern"]
-      },
-      {
-        title: "Monument design",
-        category: "commercial",
-        image: "./monument design (3).png",
-        description: "Premium monument design for a stronger, more memorable client experience.",
-        tags: ["Interior", "Monument", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Prayer Area Interior Design-5.jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Double Heigh Lobby with Stairs Area View.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Chef KItchen View (2).jpg.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./bedroom interior 02 (2).jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./bedroom interior 02 (1).jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./bedroom interior design.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./media wall interior design.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Bedroom Interior Design.jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./media wall design.jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./bedroom interior design-1 (1).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./bedroom interior design-1 (2).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./kitchen interior design.jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./kitchen interior design.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./kitchen interior design-2.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Double Height interior design (2).jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Double Height interior design (3).jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./stairs lobby interior design-2.jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./lounge interior design (1).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./lounge interior design (2).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Kids room render 2.jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Kids room render 1.jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Kids room render 3.jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Kids room render 4.jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Prayer area interior design (1).jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Prayer area interior design (4).jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Prayer area interior design (3).jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./ablution area design.jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Commercial Interior 01",
-        category: "Interiors",
-        image: "./Coffee Cafe Interior Design (1).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Commercial Interior 01",
-        category: "Interiors",
-        image: "./Coffee Cafe Interior Design (2).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Commercial Interior 01",
-        category: "Interiors",
-        image: "./Coffee Cafe Interior Design (3).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Commercial Interior 01",
-        category: "Interiors",
-        image: "./Coffee Cafe Interior Design (4).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Commercial Interior 01",
-        category: "Interiors",
-        image: "./Coffee Cafe Interior Design (5).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Commercial Interior 01",
-        category: "Interiors",
-        image: "./Coffee Cafe Interior Design (6).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Bath Room Interior Design VIew 2.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Bath Room Interior Design VIew 1.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./bath room interior design-1.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./bath room interior design-2.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./bathroom interior design-4.png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Cinema Interior Design View (1).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 01",
-        category: "Interiors",
-        image: "./Cinema Interior Design View (2).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 02",
-        category: "Interiors",
-        image: "./Male Steam,Suana,Shower and Sitting Area Views (3).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 03",
-        category: "Interiors",
-        image: "./Male Steam,Suana,Shower and Sitting Area Views (4).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 04",
-        category: "Interiors",
-        image: "./Male Steam,Suana,Shower and Sitting Area Views (6).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Residential Interior 05",
-        category: "Interiors",
-        image: "./Male Steam,Suana,Shower and Sitting Area Views (7).png",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Residential", "Interior", "Modern"]
-      },
-      {
-        title: "Reception Interior 01",
-        category: "Interiors",
-        image: "./Reception Interior Design (1).jpg",
-        description: "Reception interior designed to elevate visitor experience.",
-        tags: ["Reception", "Interior", "Modern"]
-      },
-      {
-        title: "Reception Interior 02",
-        category: "Interiors",
-        image: "./Reception Interior Design (2).png",
-        description: "Elegant reception counter and wall treatment concept.",
-        tags: ["Reception", "Interior", "Feature"]
-      },
-      {
-        title: "Executive Office Interior 01",
-        category: "Interiors",
-        image: "./Executive Office Interior Design (1).jpg",
-        description: "Executive office interior with elegant spatial planning.",
-        tags: ["Office", "Interior", "Executive"]
-      },
-      {
-        title: "Executive Office Interior 02",
-        category: "Interiors",
-        image: "./Executive Office Interior Design (2).jpg",
-        description: "Professional office interior concept with refined finishes.",
-        tags: ["Office", "Interior", "Workspace"]
-      },
-      {
-        title: "Executive Office Interior 03",
-        category: "Interiors",
-        image: "./Executive Office Interior Design (3).jpg",
-        description: "Premium office interior arrangement for executive spaces.",
-        tags: ["Office", "Executive", "Interior"]
-      },
-      {
-        title: "Executive Office Interior 04",
-        category: "Interiors",
-        image: "./Executive Office Interior Design (4).jpg",
-        description: "Executive office concept with clean furniture layout.",
-        tags: ["Office", "Interior", "Professional"]
-      },
-      {
-        title: "Executive Office Interior PNG",
-        category: "Interiors",
-        image: "./executive office interior design.png",
-        description: "Executive office render showing premium corporate aesthetics.",
-        tags: ["Office", "Interior", "Render"]
-      },
-      {
-        title: "Office Reception Interior",
-        category: "Interiors",
-        image: "./office reception interior design.jpg",
-        description: "Reception interior designed to create a polished first impression.",
-        tags: ["Office", "Reception", "Interior"]
-      },
-      {
-        title: "Mini Office Interior 01",
-        category: "Interiors",
-        image: "./mini office interior design (1).png",
-        description: "Compact office planning with functional circulation.",
-        tags: ["Office", "Mini", "Interior"]
-      },
-      {
-        title: "Mini Office Interior 02",
-        category: "Interiors",
-        image: "./mini office interior design (2).png",
-        description: "Small office concept with practical and elegant design language.",
-        tags: ["Office", "Interior", "Compact"]
-      },
-      {
-        title: "Mini Office Interior 03",
-        category: "Interiors",
-        image: "./mini office interior design (3).png",
-        description: "Workspace concept optimized for compact office layouts.",
-        tags: ["Office", "Workspace", "Interior"]
-      },
-      {
-        title: "Meeting Room Interior 01",
-        category: "Interiors",
-        image: "./Meeting Room Interior Design (1).jpg",
-        description: "Meeting room interior designed for focus and professionalism.",
-        tags: ["Office", "Meeting Room", "Interior"]
-      },
-      {
-        title: "Meeting Room Interior 02",
-        category: "Interiors",
-        image: "./Meeting Room Interior Design (2).png",
-        description: "Modern meeting room concept with strong interior identity.",
-        tags: ["Office", "Conference", "Interior"]
-      },
-      {
-        title: "Right Side Wall",
-        category: "commercial",
-        image: "./right side wall.png",
-        description: "Feature wall or side elevation detail designed with visual depth.",
-        tags: ["Wall", "Detail", "Design"]
-      },
-      {
-        title: "School Design 01",
-        category: "institution",
-        image: "./school/school elevation design (1).png",
-        description: "Institutional school concept with organized planning and welcoming architectural form.",
-        tags: ["School", "Institution", "Education"]
-      },
-      {
-        title: "School Design 02",
-        category: "institution",
-        image: "./school/school elevation design (2).png",
-        description: "Educational building concept combining clarity, structure and practical circulation.",
-        tags: ["Academic", "Campus", "Institutional"]
-      },
-      {
-        title: "Hospital Concept 01",
-        category: "institution",
-        image: "./hospital/hospital elevation design (1).png",
-        description: "Healthcare architecture with clean zoning, calm character and efficient organization.",
-        tags: ["Hospital", "Healthcare", "Planning"]
-      },
-      {
-        title: "Hospital Concept 02",
-        category: "institution",
-        image: "./hospital/hospital elevation design (2).png",
-        description: "Modern medical facility exterior designed for clarity, trust and accessibility.",
-        tags: ["Medical", "Institution", "Exterior"]
-      },
-      {
-        title: "Masjid 01",
-        category: "institution",
-        image: "./Masjid (1).png",
-        description: "Institutional religious architecture with calm formal expression.",
-        tags: ["Institution", "Masjid", "Architecture"]
-      },
-      {
-        title: "Masjid 02",
-        category: "institution",
-        image: "./Masjid (2).png",
-        description: "Religious building concept with balanced geometry and identity.",
-        tags: ["Institution", "Religious", "Design"]
-      },
-      {
-        title: "Masjid 03",
-        category: "institution",
-        image: "./Masjid (3).png",
-        description: "Architectural concept for a masjid with clear visual hierarchy.",
-        tags: ["Institution", "Masjid", "Concept"]
-      },
-
-      {
-        title: "House Elevation Render",
-        category: "residential",
-        image: "./house elevation.png",
-        description: "Residential facade render showing elevation treatment.",
-        tags: ["Residential", "Elevation", "Render"]
-      },
-      {
-        title: "House Elevation 01",
-        category: "residential",
-        image: "./house elevation design 1.png",
-        description: "House elevation with simple and modern exterior detailing.",
-        tags: ["Residential", "House", "Elevation"]
-      },
-      {
-        title: "House Elevation 02",
-        category: "residential",
-        image: "./house elevation design (2).jpg",
-        description: "Residential exterior with clean geometry and proportion.",
-        tags: ["Residential", "Facade", "Home"]
-      },
-      {
-        title: "House Elevation 03",
-        category: "residential",
-        image: "./house elevation design (3).jpg",
-        description: "Home frontage concept with practical and elegant styling.",
-        tags: ["House", "Residential", "Exterior"]
-      },
-      {
-        title: "House Elevation 05",
-        category: "residential",
-        image: "./house elevation design (5).jpg",
-        description: "Contemporary residence elevation with refined layout.",
-        tags: ["Residence", "House", "Design"]
-      },
-      {
-        title: "House Elevation 06",
-        category: "residential",
-        image: "./house elevation design (6).jpg",
-        description: "Stylish residential elevation concept for urban housing.",
-        tags: ["Residential", "Urban", "Home"]
-      },
-      {
-        title: "House Elevation 07",
-        category: "residential",
-        image: "./house elevation design (7).jpg",
-        description: "Modern home elevation with simple and balanced character.",
-        tags: ["House", "Exterior", "Modern"]
-      },
-      {
-        title: "House Elevation 08",
-        category: "residential",
-        image: "./house elevation design (8).jpg",
-        description: "Residential facade showing strong composition and depth.",
-        tags: ["House", "Facade", "Residence"]
-      },
-      {
-        title: "House Elevation 10",
-        category: "residential",
-        image: "./house elevation design (10).jpg",
-        description: "Residential design focused on neat frontage and modern appeal.",
-        tags: ["Residential", "Elevation", "Exterior"]
-      },
-      {
-        title: "House Elevation 11",
-        category: "residential",
-        image: "./house elevation design (11).jpg",
-        description: "House exterior concept with a calm architectural language.",
-        tags: ["Home", "Residential", "Frontage"]
-      },
-      {
-        title: "House Elevation 17",
-        category: "residential",
-        image: "./house elevation design (17).jpg",
-        description: "Refined house elevation concept with balanced facade rhythm.",
-        tags: ["Residence", "Home", "Design"]
-      },
-      {
-        title: "New Hero 01",
-        category: "residential",
-        image: "./new hero-1.jpg",
-        description: "Residential concept render prepared as a featured hero visual.",
-        tags: ["Residential", "Render", "Hero"]
-      },
-      {
-        title: "New Hero 02",
-        category: "residential",
-        image: "./new hero 2.jpg",
-        description: "Featured home concept with strong architectural presence.",
-        tags: ["Residential", "Home", "Visual"]
-      },
-      {
-        title: "New Hero 03",
-        category: "residential",
-        image: "./new hero-3.jpeg",
-        description: "Modern architectural render with bold exterior identity.",
-        tags: ["Residential", "Exterior", "Concept"]
-      },
-      {
-        title: "New Hero 04",
-        category: "residential",
-        image: "./new hero-4.jpeg",
-        description: "Elegant home concept developed as presentation visual.",
-        tags: ["Residential", "House", "Render"]
-      },
-      {
-        title: "New Hero 05",
-        category: "residential",
-        image: "./new hero 5.jpeg",
-        description: "Premium house concept with a clean and modern frontage.",
-        tags: ["Residential", "Premium", "Frontage"]
-      },
-      {
-        title: "New Hero 06",
-        category: "residential",
-        image: "./new hero-6.png",
-        description: "Featured residential visual with refined architectural form.",
-        tags: ["Residential", "Render", "Modern"]
-      },
-      {
-        title: "New Hero 07",
-        category: "residential",
-        image: "./new hero-7.jpeg",
-        description: "Architectural concept image with balanced massing and style.",
-        tags: ["Residential", "Concept", "Home"]
-      },
-      {
-        title: "New Hero 08",
-        category: "residential",
-        image: "./new hero-8.png",
-        description: "Home exterior visual prepared in a premium presentation style.",
-        tags: ["Residential", "Exterior", "Visual"]
-      },
-      {
-        title: "New Hero 09",
-        category: "residential",
-        image: "./new hero-9.jpg",
-        description: "Residential hero image focused on modern facade language.",
-        tags: ["Residential", "Facade", "Hero"]
-      },
-      {
-        title: "New Hero 10",
-        category: "residential",
-        image: "./new hero 10.jpg",
-        description: "Featured house concept with elegant proportions and modern lines.",
-        tags: ["Residential", "House", "Presentation"]
-      },
-      {
-        title: "New Hero 11",
-        category: "residential",
-        image: "./new hero 11.jpg",
-        description: "Modern residential presentation render with bold visual depth.",
-        tags: ["Residential", "Render", "Frontage"]
-      },
-      {
-        title: "New Hero 12",
-        category: "residential",
-        image: "./new hero 12.jpg",
-        description: "Premium house concept render for portfolio showcase.",
-        tags: ["Residential", "Premium", "Render"]
-      },
-      {
-  title: "Islamic Center 01",
-  category: "masjid",
-  image: "./Islamic Center-01/Islamic Center (1).png",
-  description: "Islamic center exterior concept.",
-  tags: ["Masjid", "Islamic Center"]
-},
-{
-title: "Islamic Center 02",
-  category: "masjid",
-  image: "./Islamic Center-01/Islamic Center (2).png",
-  description: "Islamic center exterior concept.",
-  tags: ["Masjid", "Islamic Center"]
-},
-{
-  title: "Islamic Center 03",
-  category: "masjid",
-  image: "./Islamic Center-01/Islamic Center (3).png",
-  description: "Islamic center exterior concept.",
-  tags: ["Masjid", "Islamic Center"]
-},
-{
-  title: "Islamic Center 01",
-  category: "masjid",
-  image: "./islamic center-2/islamic center design (1).jpg",
-  description: "Islamic center exterior concept.",
-  tags: ["Masjid", "Islamic Center"]
-},
-{
-  title: "Islamic Center 02",
-  category: "masjid",
-  image: "./islamic center-2/islamic center design (2).jpg",
-  description: "Islamic center exterior concept.",
-  tags: ["Masjid", "Islamic Center"]
-},
-{
-  title: "Islamic Center 03",
-  category: "masjid",
-  image: "./islamic center-2/islamic center design (3).jpg",
-  description: "Islamic center exterior concept.",
-  tags: ["Masjid", "Islamic Center"]
-},
-{
-  title: "Islamic Center 04",
-  category: "masjid",
-  image: "./islamic center-2/islamic center design (4).jpg",
-  description: "Islamic center exterior concept.",
-  tags: ["Masjid", "Islamic Center"]
-},
-{
-  title: "Islamic Center 05",
-  category: "masjid",
-  image: "./islamic center-2/islamic center design (5).jpg",
-  description: "Islamic center exterior concept.",
-  tags: ["Masjid", "Islamic Center"]
-},
-{
-      
-        title: "Park Design 01",
-        category: "landscape",
-        image: "./park design (1).jpg",
-        description: "Landscape layout designed for movement, relaxation and visual balance.",
-        tags: ["Landscape", "Park", "Outdoor"]
-      },
-      {
-        title: "Park Design 01 PNG",
-        category: "landscape",
-        image: "./park design 1.png",
-        description: "Rendered landscape concept for public outdoor space.",
-        tags: ["Landscape", "Render", "Park"]
-      },
-      {
-        title: "Park Design 03",
-        category: "landscape",
-        image: "./park design 3.png",
-        description: "Rendered landscape layout with strong spatial structure.",
-        tags: ["Landscape", "Render", "Site"]
-      },
-      {
-        title: "Park Design 04",
-        category: "landscape",
-        image: "./park design 4.png",
-        description: "Park visualization showing neat site organization.",
-        tags: ["Landscape", "Park", "Visualization"]
-      },
-      {
-        title: "Park Design 05",
-        category: "landscape",
-        image: "./park design 5.png",
-        description: "Outdoor concept designed for visual calm and function.",
-        tags: ["Landscape", "Outdoor", "Green"]
-      },
-      {
-        title: "Park Design 06",
-        category: "landscape",
-        image: "./park design 6.png",
-        description: "Landscape render developed with modern site planning.",
-        tags: ["Landscape", "Planning", "Render"]
-      },
-      {
-        title: "Park Design 08",
-        category: "landscape",
-        image: "./park design 8.png",
-        description: "Park design concept focused on clarity and movement.",
-        tags: ["Landscape", "Movement", "Outdoor"]
-      },
-      {
-        title: "Park Design 09",
-        category: "landscape",
-        image: "./park design 9.png",
-        description: "Landscape view with contemporary planning language.",
-        tags: ["Landscape", "Park", "Concept"]
-      },
-      {
-        title: "Park Design 10",
-        category: "landscape",
-        image: "./park design 10.png",
-        description: "Landscape scheme with structured site composition.",
-        tags: ["Landscape", "Site", "Outdoor"]
-      },
-      {
-        title: "Park Design 11",
-        category: "landscape",
-        image: "./park design11.png",
-        description: "Public space render with organized paths and green areas.",
-        tags: ["Landscape", "Public", "Green"]
-      },
-      {
-        title: "Park Design 12",
-        category: "landscape",
-        image: "./park design 12.png",
-        description: "Outdoor planning concept with greenery and circulation focus.",
-        tags: ["Landscape", "Planning", "Park"]
-      },
-      {
-        title: "Park Design 13",
-        category: "landscape",
-        image: "./park design 13.png",
-        description: "Modern park visualization with organized zoning.",
-        tags: ["Landscape", "Public Space", "Design"]
-      },
-      {
-        title: "Park Design 14",
-        category: "landscape",
-        image: "./park design 14.png",
-        description: "Landscape render developed for calm and functional outdoor use.",
-        tags: ["Landscape", "Outdoor", "Render"]
-      },
-      {
-        title: "Park Design 16",
-        category: "landscape",
-        image: "./park design 16.png",
-        description: "Park concept focused on open movement and greenery.",
-        tags: ["Landscape", "Park", "Green"]
-      },
-      {
-        title: "Park Design 17",
-        category: "landscape",
-        image: "./park design17.png",
-        description: "Landscape concept with clean zoning and usable layout.",
-        tags: ["Landscape", "Site", "Planning"]
-      },
-      {
-        title: "Park Design 19",
-        category: "landscape",
-        image: "./park design 19.png",
-        description: "Landscape proposal created for public recreational experience.",
-        tags: ["Landscape", "Public", "Outdoor"]
-      },
-      {
-        title: "Park Design 21",
-        category: "landscape",
-        image: "./park design 21.png",
-        description: "Landscape visualization with modern pathways and planting zones.",
-        tags: ["Landscape", "Park", "Planning"]
-      },
-      {
-        title: "Park Design 22",
-        category: "landscape",
-        image: "./park design 22.png",
-        description: "Outdoor public space concept with neat zoning.",
-        tags: ["Landscape", "Outdoor", "Urban"]
-      },
-      {
-        title: "Park Design 23",
-        category: "landscape",
-        image: "./park design23.png",
-        description: "Refined park planning presentation with strong clarity.",
-        tags: ["Landscape", "Presentation", "Park"]
-      },
-      {
-        title: "Park Design 24",
-        category: "landscape",
-        image: "./park design 24.png",
-        description: "Creative landscape planning with premium visual presentation.",
-        tags: ["Landscape", "Creative", "Park"]
-      },
-
-      {
-        title: "Town Planning 01",
-        category: "planning",
-        image: "./town planning/town planning design (1).jpg",
-        description: "Town planning proposal developed with functional zoning and long-term usability in mind.",
-        tags: ["Planning", "Urban", "Layout"]
-      }
-    ];
+  {
+    "image": "./portfolio-images/apartments/apartment-elevation-design-1-33960376b.webp",
+    "title": "apartment elevation design (1)",
+    "category": "Apartments",
+    "folders": [
+      "Apartments"
+    ],
+    "tags": [
+      "Apartment Exterior 01",
+      "Exterior",
+      "Facade",
+      "Residential"
+    ],
+    "description": "Balanced residential elevation with refined facade proportions and modern finish."
+  },
+  {
+    "image": "./portfolio-images/apartments/apartment-elevation-design-1-79a801da2.webp",
+    "title": "apartment elevation design (1)",
+    "category": "Apartments",
+    "folders": [
+      "Apartments"
+    ],
+    "tags": [
+      "Apartment",
+      "Apartment Exterior 01",
+      "Residential"
+    ],
+    "description": "Apartment exterior concept."
+  },
+  {
+    "image": "./portfolio-images/apartments/apartment-elevation-design-2-91114ae92.webp",
+    "title": "apartment elevation design (2)",
+    "category": "Apartments",
+    "folders": [
+      "Apartments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/apartments/apartment-elevation-design-3-bc1289ec2.webp",
+    "title": "apartment elevation design (3)",
+    "category": "Apartments",
+    "folders": [
+      "Apartments"
+    ],
+    "tags": [
+      "Apartment",
+      "Apartment Exterior 03",
+      "Residential"
+    ],
+    "description": "Apartment exterior concept."
+  },
+  {
+    "image": "./portfolio-images/apartments/apartment-elevation-design-4-f3ff6c4ee.webp",
+    "title": "apartment elevation design (4)",
+    "category": "Apartments",
+    "folders": [
+      "Apartments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/apartments/apartment-elevation-design-5-7a3369fc6.webp",
+    "title": "apartment elevation design (5)",
+    "category": "Apartments",
+    "folders": [
+      "Apartments"
+    ],
+    "tags": [
+      "Apartment",
+      "Apartment Exterior 05",
+      "Home",
+      "New Hero 02",
+      "Residential",
+      "Visual"
+    ],
+    "description": "Apartment exterior concept."
+  },
+  {
+    "image": "./portfolio-images/apartments/apartment-elevation-design-6-9699c68d3.webp",
+    "title": "apartment elevation design (6)",
+    "category": "Apartments",
+    "folders": [
+      "Apartments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/apartments/apartment-elevation-design-7-f3c35b67a.webp",
+    "title": "apartment elevation design (7)",
+    "category": "Apartments",
+    "folders": [
+      "Apartments"
+    ],
+    "tags": [
+      "Apartment",
+      "Apartment Exterior 07",
+      "Residential"
+    ],
+    "description": "Apartment exterior concept."
+  },
+  {
+    "image": "./portfolio-images/bathroom-interiors/bath-interior-design-2d229cf3a.webp",
+    "title": "bath interior design",
+    "category": "Bathroom Interiors",
+    "folders": [
+      "Bathroom Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/bathroom-interiors/bathroom-interior-design-416fcc716.webp",
+    "title": "bathroom interior design",
+    "category": "Bathroom Interiors",
+    "folders": [
+      "Bathroom Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Bathroom Interiors",
+    "image": "./Bath Room Interior Design VIew 2.png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Bathroom Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Bathroom Interiors",
+    "image": "./Bath Room Interior Design VIew 1.png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Bathroom Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Bathroom Interiors",
+    "image": "./bath room interior design-2.png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Bathroom Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Bathroom Interiors",
+    "image": "./bathroom interior design-4.png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Bathroom Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/classic-interiors/classic-interior-design-1-fe422cefc.webp",
+    "title": "classic interior design (1)",
+    "category": "Classic Interiors",
+    "folders": [
+      "Classic Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/classic-interiors/classic-interior-design-2-1c043af88.webp",
+    "title": "classic interior design (2)",
+    "category": "Classic Interiors",
+    "folders": [
+      "Classic Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/classic-interiors/classic-interior-design-3-7065718fb.webp",
+    "title": "classic interior design (3)",
+    "category": "Classic Interiors",
+    "folders": [
+      "Classic Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp",
+    "title": "commercial elevation design (1)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-1-41dbc2ce4.webp",
+    "title": "commercial elevation design (1)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Commercial",
+      "Commercial Elevation 01 JPG",
+      "Exterior",
+      "Facade"
+    ],
+    "description": "Commercial elevation concept with modern facade treatment."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-2-8dfa96775.webp",
+    "title": "commercial elevation design (2)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Building",
+      "Commercial",
+      "Commercial Elevation 02 JPG",
+      "Exterior"
+    ],
+    "description": "Business frontage designed with simple and bold proportions."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-2-a9e2b238b.webp",
+    "title": "commercial elevation design (2)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-2-1c86ed307.webp",
+    "title": "commercial elevation design (2)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Commercial",
+      "Commercial Elevation 02 PNG",
+      "Facade",
+      "Modern"
+    ],
+    "description": "Commercial elevation with clean geometry and sharp form."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-3-68fcd37e2.webp",
+    "title": "commercial elevation design (3)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Architecture",
+      "Commercial",
+      "Commercial Elevation 03 JPG",
+      "Frontage"
+    ],
+    "description": "Contemporary facade concept for commercial architecture."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-3-ca4500e6c.webp",
+    "title": "commercial elevation design (3)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Commercial",
+      "Commercial Elevation 03 PNG",
+      "Exterior",
+      "Render"
+    ],
+    "description": "Alternate commercial elevation render with balanced massing."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-4-d46f3b392.webp",
+    "title": "commercial elevation design (4)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Commercial",
+      "Commercial Elevation 04 JPG",
+      "Exterior",
+      "Premium"
+    ],
+    "description": "Refined business building frontage with premium appeal."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-5-f3cbf388e.webp",
+    "title": "commercial elevation design (5)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Commercial",
+      "Commercial Elevation 05 PNG",
+      "Elevation",
+      "Render"
+    ],
+    "description": "Rendered elevation view for a modern business building."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-6-3aede610f.webp",
+    "title": "commercial elevation design (6)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Commercial",
+      "Commercial Elevation 06 PNG",
+      "Exterior",
+      "Modern"
+    ],
+    "description": "Commercial exterior showing modern frontage composition."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-7-38a88153a.webp",
+    "title": "commercial elevation design (7)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Commercial",
+      "Commercial Elevation 07 PNG",
+      "Design",
+      "Facade"
+    ],
+    "description": "Facade concept focused on clean lines and clarity."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-9-bc67ea921.webp",
+    "title": "commercial elevation design (9)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Commercial",
+      "Commercial Elevation 09 PNG",
+      "Frontage",
+      "Modern"
+    ],
+    "description": "Professional commercial frontage with modern design language."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-10-0615d6fb3.webp",
+    "title": "commercial elevation design (10)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Commercial",
+      "Commercial Elevation 10 PNG",
+      "Exterior",
+      "Urban"
+    ],
+    "description": "Commercial concept designed for a strong urban presence."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/commercial-elevation-design-11-efd810b7f.webp",
+    "title": "commercial elevation design (11)",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/indoor-sports-building-ab2fefbdc.webp",
+    "title": "Indoor sports building",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/plaza-elevation-design-5c2e35a27.webp",
+    "title": "Plaza elevation design",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ],
+    "tags": [
+      "Commercial",
+      "Commercial Plaza Elevation",
+      "Elevation",
+      "Plaza"
+    ],
+    "description": "Contemporary commercial plaza frontage with strong visual identity."
+  },
+  {
+    "image": "./portfolio-images/commercial-elevations/silaj-furniture-showroom-elevation-8fdc73ca9.webp",
+    "title": "SILAJ furniture showroom elevation",
+    "category": "Commercial Elevations",
+    "folders": [
+      "Commercial Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-1-bc818128f.webp",
+    "title": "Cafe interior design (1)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-2-f7dfc5b44.webp",
+    "title": "Cafe interior design (2)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-3-3b7dc41df.webp",
+    "title": "Cafe interior design (3)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-4-029a76098.webp",
+    "title": "Cafe interior design (4)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-5-c218e421c.webp",
+    "title": "Cafe interior design (5)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-6-4e4462b5e.webp",
+    "title": "Cafe interior design (6)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-7-58fb3910d.webp",
+    "title": "Cafe interior design (7)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-8-f48064aa9.webp",
+    "title": "Cafe interior design (8)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-1-1-e0a33718c.webp",
+    "title": "cafe interior design-1 (1)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-1-2-4e0a29d15.webp",
+    "title": "cafe interior design-1 (2)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-1-3-a26b7dc93.webp",
+    "title": "cafe interior design-1 (3)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-1-4-df4aee17f.webp",
+    "title": "cafe interior design-1 (4)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cafe-interior-design-1-5-8b0902b90.webp",
+    "title": "cafe interior design-1 (5)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/chatgpt-image-nov-25-2026-02-55-20-pm-b2a62476c.webp",
+    "title": "ChatGPT Image Nov 25, 2026, 02_55_20 PM",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cigar-lounge-interior-design-1-265df338a.webp",
+    "title": "cigar lounge interior design (1)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cigar-lounge-interior-design-2-2a2d07c39.webp",
+    "title": "cigar lounge interior design (2)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cigar-lounge-interior-design-3-f51806354.webp",
+    "title": "cigar lounge interior design (3)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/cigar-lounge-interior-design-4-154699c6f.webp",
+    "title": "cigar lounge interior design (4)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/coffee-shop-interior-design-1-ff427ce01.webp",
+    "title": "Coffee Shop Interior Design (1)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ],
+    "tags": [
+      "Commercial Interior 01",
+      "Interior",
+      "Modern",
+      "Residential"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/coffee-shop-interior-design-2-d13c5c851.webp",
+    "title": "Coffee Shop Interior Design (2)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ],
+    "tags": [
+      "Commercial Interior 01",
+      "Interior",
+      "Modern",
+      "Residential"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/coffee-shop-interior-design-3-b5a62049c.webp",
+    "title": "Coffee Shop Interior Design (3)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/coffee-shop-interior-design-4-ea6a9d078.webp",
+    "title": "Coffee Shop Interior Design (4)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/coffee-shop-interior-design-5-1a4e79939.webp",
+    "title": "Coffee Shop Interior Design (5)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/coffee-shop-interior-design-6-47e3a250e.webp",
+    "title": "Coffee Shop Interior Design (6)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ],
+    "tags": [
+      "Commercial Interior 01",
+      "Interior",
+      "Modern",
+      "Residential"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "title": "Commercial Interior 01",
+    "category": "Commercial Interiors",
+    "image": "./Coffee Cafe Interior Design (2).png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "title": "Commercial Interior 01",
+    "category": "Commercial Interiors",
+    "image": "./Coffee Cafe Interior Design (4).png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "title": "Commercial Interior 01",
+    "category": "Commercial Interiors",
+    "image": "./Coffee Cafe Interior Design (6).png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/counter-design-1-8a4d5e104.webp",
+    "title": "Counter Design-1",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/digital-library-interior-design-1-6b661d22f.webp",
+    "title": "Digital library interior design (1)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/digital-library-interior-design-2-82e90391a.webp",
+    "title": "Digital library interior design (2)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/digital-library-interior-design-3-364c1edc2.webp",
+    "title": "Digital library interior design (3)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/digital-library-interior-design-4-309b712f8.webp",
+    "title": "Digital library interior design (4)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/digital-library-interior-design-5-051ad6183.webp",
+    "title": "Digital library interior design (5)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/digital-library-interior-design-6-7f6a96ce1.webp",
+    "title": "Digital library interior design (6)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/digital-library-interior-design-7-cf60acfb0.webp",
+    "title": "Digital library interior design (7)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/digital-library-interior-design-8-b4bd428fc.webp",
+    "title": "Digital library interior design (8)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/digital-library-interior-design-9-cec566af4.webp",
+    "title": "Digital library interior design (9)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/digital-library-interior-design-10-9c3125049.webp",
+    "title": "Digital library interior design (10)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/garments-shop-interior-design-1-566056a98.webp",
+    "title": "garments shop interior design (1)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/garments-shop-interior-design-2-882cd1b65.webp",
+    "title": "garments shop interior design (2)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/reception-onterior-design-1-0ae9918e2.webp",
+    "title": "reception onterior design (1)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/reception-onterior-design-2-358fea747.webp",
+    "title": "reception onterior design (2)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/commercial-interiors/reception-onterior-design-3-2fbfed31a.webp",
+    "title": "reception onterior design (3)",
+    "category": "Commercial Interiors",
+    "folders": [
+      "Commercial Interiors"
+    ]
+  },
+  {
+    "title": "School Design 02",
+    "category": "Education",
+    "image": "./school/school elevation design (2).png",
+    "description": "Educational building concept combining clarity, structure and practical circulation.",
+    "tags": [
+      "Academic",
+      "Campus",
+      "Institutional"
+    ],
+    "folders": [
+      "Education"
+    ]
+  },
+  {
+    "image": "./portfolio-images/education/school-elevation-design-2-751c46bfb.webp",
+    "title": "school elevation design (2)",
+    "category": "Education",
+    "folders": [
+      "Education"
+    ]
+  },
+  {
+    "image": "./portfolio-images/education/school-elevation-design-3-9c1759381.webp",
+    "title": "school elevation design (3)",
+    "category": "Education",
+    "folders": [
+      "Education"
+    ],
+    "tags": [
+      "Education",
+      "Institution",
+      "School",
+      "School Design 01"
+    ],
+    "description": "Institutional school concept with organized planning and welcoming architectural form."
+  },
+  {
+    "image": "./portfolio-images/education/university-design-1-65aa48ebb.webp",
+    "title": "university design (1)",
+    "category": "Education",
+    "folders": [
+      "Education"
+    ]
+  },
+  {
+    "image": "./portfolio-images/education/university-design-2-28de30b84.webp",
+    "title": "university design (2)",
+    "category": "Education",
+    "folders": [
+      "Education"
+    ]
+  },
+  {
+    "image": "./portfolio-images/education/university-design-4-096589d84.webp",
+    "title": "university design (4)",
+    "category": "Education",
+    "folders": [
+      "Education"
+    ]
+  },
+  {
+    "image": "./portfolio-images/farmhouses/farmhouse-elevation-design-1-3ba063102.webp",
+    "title": "farmhouse elevation design (1)",
+    "category": "Farmhouses",
+    "folders": [
+      "Farmhouses"
+    ]
+  },
+  {
+    "image": "./portfolio-images/farmhouses/farmhouse-elevation-design-1-16ab32918.webp",
+    "title": "farmhouse elevation design (1)",
+    "category": "Farmhouses",
+    "folders": [
+      "Farmhouses"
+    ],
+    "tags": [
+      "Exterior",
+      "Farm House",
+      "Farm House Concept 01",
+      "Luxury"
+    ],
+    "description": "Luxury farmhouse concept with calm language, spacious frontage and premium detailing."
+  },
+  {
+    "image": "./portfolio-images/farmhouses/farmhouse-elevation-design-2-128fbb841.webp",
+    "title": "farmhouse elevation design (2)",
+    "category": "Farmhouses",
+    "folders": [
+      "Farmhouses"
+    ],
+    "tags": [
+      "Concept",
+      "Farm House Concept 02",
+      "Farmhouse",
+      "Residence"
+    ],
+    "description": "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines."
+  },
+  {
+    "image": "./portfolio-images/farmhouses/farmhouse-elevation-design-2-73893da9f.webp",
+    "title": "farmhouse elevation design (2)",
+    "category": "Farmhouses",
+    "folders": [
+      "Farmhouses"
+    ]
+  },
+  {
+    "title": "Feature Wall 02",
+    "category": "Feature Walls",
+    "image": "./Feature Walls/feature wall elevation design (2).jpg",
+    "description": "Premium interior wall treatment for a stronger, more memorable client experience.",
+    "tags": [
+      "Interior",
+      "Wall",
+      "Modern"
+    ],
+    "folders": [
+      "Feature Walls"
+    ]
+  },
+  {
+    "image": "./portfolio-images/feature-walls/feature-wall-elevation-design-1-889e0e404.webp",
+    "title": "feature wall elevation design (1)",
+    "category": "Feature Walls",
+    "folders": [
+      "Feature Walls"
+    ],
+    "tags": [
+      "Commercial",
+      "Feature Wall",
+      "Feature Wall 01",
+      "Interior"
+    ],
+    "description": "Creative feature wall concept for branded interior spaces."
+  },
+  {
+    "image": "./portfolio-images/feature-walls/feature-wall-elevation-design-2-9f4bfc679.webp",
+    "title": "feature wall elevation design (2)",
+    "category": "Feature Walls",
+    "folders": [
+      "Feature Walls"
+    ]
+  },
+  {
+    "image": "./portfolio-images/hospitals/hospital-elevation-design-1-00873f7ec.webp",
+    "title": "hospital elevation design (1)",
+    "category": "Hospitals",
+    "folders": [
+      "Hospitals"
+    ],
+    "tags": [
+      "Healthcare",
+      "Hospital",
+      "Hospital Concept 01",
+      "Planning"
+    ],
+    "description": "Healthcare architecture with clean zoning, calm character and efficient organization."
+  },
+  {
+    "image": "./portfolio-images/hospitals/hospital-elevation-design-2-9cef845a0.webp",
+    "title": "hospital elevation design (2)",
+    "category": "Hospitals",
+    "folders": [
+      "Hospitals"
+    ],
+    "tags": [
+      "Exterior",
+      "Hospital Concept 02",
+      "Institution",
+      "Medical",
+      "New Hero 08",
+      "Residential",
+      "Visual"
+    ],
+    "description": "Modern medical facility exterior designed for clarity, trust and accessibility."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-1-8bb33a237.webp",
+    "title": "house interior design (1)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-1-8a55ae801.webp",
+    "title": "house interior design (1)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-2-0239a22bf.webp",
+    "title": "house interior design (2)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-2-de9b34a47.webp",
+    "title": "house interior design (2)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-2-453e1e1a2.webp",
+    "title": "house interior design (2)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-3-e87c9b26c.webp",
+    "title": "house interior design (3)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-3-b900486c8.webp",
+    "title": "house interior design (3)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01",
+      "house interior design (7)"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-4-d4a324ffa.webp",
+    "title": "house interior design (4)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-4-8a68952fa.webp",
+    "title": "house interior design (4)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-4-99f82c7c3.webp",
+    "title": "house interior design (4)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-5-36ea85e3a.webp",
+    "title": "house interior design (5)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-5-413b4fa7d.webp",
+    "title": "house interior design (5)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-6-4f1d94a11.webp",
+    "title": "house interior design (6)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-6-267bd5bb7.webp",
+    "title": "house interior design (6)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "house interior design (16)"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-8-9047a2cf3.webp",
+    "title": "house interior design (8)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-8-1cacb7390.webp",
+    "title": "house interior design (8)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-9-796992146.webp",
+    "title": "house interior design (9)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-9-af7614fa9.webp",
+    "title": "house interior design (9)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-10-e3ddcebc1.webp",
+    "title": "house interior design (10)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-11-26628fd78.webp",
+    "title": "house interior design (11)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-12-e2708ebf6.webp",
+    "title": "house interior design (12)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-12-bc00bab49.webp",
+    "title": "house interior design (12)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-13-6f52a205f.webp",
+    "title": "house interior design (13)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-14-95b2d4384.webp",
+    "title": "house interior design (14)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-15-f2e714bf3.webp",
+    "title": "house interior design (15)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-15-20bede541.webp",
+    "title": "house interior design (15)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-17-9117ed083.webp",
+    "title": "house interior design (17)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-17-e9fecb469.webp",
+    "title": "house interior design (17)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-18-20a78c2fb.webp",
+    "title": "house interior design (18)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-19-7910bfe32.webp",
+    "title": "house interior design (19)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-20-af4bc1f37.webp",
+    "title": "house interior design (20)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-22-0e8fddad9.webp",
+    "title": "house interior design (22)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-22-a7dacf809.webp",
+    "title": "house interior design (22)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-23-91dbcf187.webp",
+    "title": "house interior design (23)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-24-9bffe5cd0.webp",
+    "title": "house interior design (24)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-24-d88199972.webp",
+    "title": "house interior design (24)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-25-eb6b1926b.webp",
+    "title": "house interior design (25)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-26-5c0cacdee.webp",
+    "title": "house interior design (26)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Modern",
+      "Residential",
+      "Residential Interior 01"
+    ],
+    "description": "Reception interior designed to elevate visitor experience."
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-28-546d0db57.webp",
+    "title": "house interior design (28)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-29-824c6392a.webp",
+    "title": "house interior design (29)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-30-ecc4fbbca.webp",
+    "title": "house interior design (30)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-32-06c82783e.webp",
+    "title": "house interior design (32)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-33-184e569a5.webp",
+    "title": "house interior design (33)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/house-interiors/house-interior-design-34-42658e7ba.webp",
+    "title": "house interior design (34)",
+    "category": "House Interiors",
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "House Interiors",
+    "image": "./bedroom interior 02 (2).jpg",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "House Interiors",
+    "image": "./bedroom interior 02 (1).jpg",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "House Interiors",
+    "image": "./bedroom interior design.png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "House Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Interiors",
+    "image": "./Prayer Area Interior Design-5.jpg",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Interiors",
+    "image": "./media wall design.jpg",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Interiors",
+    "image": "./Double Height interior design (2).jpg",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Interiors",
+    "image": "./Prayer area interior design (4).jpg",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Interiors",
+    "image": "./Prayer area interior design (3).jpg",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Interiors",
+    "image": "./Cinema Interior Design View (1).png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 02",
+    "category": "Interiors",
+    "image": "./Male Steam,Suana,Shower and Sitting Area Views (3).png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 03",
+    "category": "Interiors",
+    "image": "./Male Steam,Suana,Shower and Sitting Area Views (4).png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 04",
+    "category": "Interiors",
+    "image": "./Male Steam,Suana,Shower and Sitting Area Views (6).png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 05",
+    "category": "Interiors",
+    "image": "./Male Steam,Suana,Shower and Sitting Area Views (7).png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/golden-hour-islamic-library-plaza-09b641121.webp",
+    "title": "Golden-Hour Islamic Library Plaza",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "title": "Islamic Center 01",
+    "category": "Islamic Centers",
+    "image": "./Islamic Center-01/Islamic Center (1).png",
+    "description": "Islamic center exterior concept.",
+    "tags": [
+      "Masjid",
+      "Islamic Center"
+    ],
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "title": "Islamic Center 01",
+    "category": "Islamic Centers",
+    "image": "./islamic center-2/islamic center design (1).jpg",
+    "description": "Islamic center exterior concept.",
+    "tags": [
+      "Masjid",
+      "Islamic Center"
+    ],
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "title": "Islamic Center 02",
+    "category": "Islamic Centers",
+    "image": "./Islamic Center-01/Islamic Center (2).png",
+    "description": "Islamic center exterior concept.",
+    "tags": [
+      "Masjid",
+      "Islamic Center"
+    ],
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "title": "Islamic Center 02",
+    "category": "Islamic Centers",
+    "image": "./islamic center-2/islamic center design (2).jpg",
+    "description": "Islamic center exterior concept.",
+    "tags": [
+      "Masjid",
+      "Islamic Center"
+    ],
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "title": "Islamic Center 03",
+    "category": "Islamic Centers",
+    "image": "./Islamic Center-01/Islamic Center (3).png",
+    "description": "Islamic center exterior concept.",
+    "tags": [
+      "Masjid",
+      "Islamic Center"
+    ],
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-2-6e239cc07.webp",
+    "title": "islamic center (2)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-3-c94f5c525.webp",
+    "title": "islamic center (3)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-4-7e883add0.webp",
+    "title": "islamic center (4)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-5-02c9a2554.webp",
+    "title": "islamic center (5)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-6-c82f9688a.webp",
+    "title": "islamic center (6)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-7-887174631.webp",
+    "title": "islamic center (7)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-8-88e926f18.webp",
+    "title": "islamic center (8)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-9-d1c6e4cef.webp",
+    "title": "islamic center (9)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-10-2642be337.webp",
+    "title": "islamic center (10)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-design-1-18a400b2f.webp",
+    "title": "islamic center design (1)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-design-3-5f2b588f5.webp",
+    "title": "islamic center design (3)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ],
+    "tags": [
+      "Islamic Center",
+      "Islamic Center 03",
+      "Masjid"
+    ],
+    "description": "Islamic center exterior concept."
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-design-4-ea7014bd3.webp",
+    "title": "islamic center design (4)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ],
+    "tags": [
+      "Islamic Center",
+      "Islamic Center 04",
+      "Masjid"
+    ],
+    "description": "Islamic center exterior concept."
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/islamic-center-design-5-1cb804aee.webp",
+    "title": "islamic center design (5)",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ],
+    "tags": [
+      "Islamic Center",
+      "Islamic Center 05",
+      "Masjid"
+    ],
+    "description": "Islamic center exterior concept."
+  },
+  {
+    "image": "./portfolio-images/islamic-centers/modern-islamic-campus-courtyard-252132ae2.webp",
+    "title": "Modern Islamic Campus Courtyard",
+    "category": "Islamic Centers",
+    "folders": [
+      "Islamic Centers"
+    ]
+  },
+  {
+    "image": "./portfolio-images/kitchen-interiors/kitchen-interior-design-1-9db02e9da.webp",
+    "title": "KItchen interior design (1)",
+    "category": "Kitchen Interiors",
+    "folders": [
+      "Kitchen Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/kitchen-interiors/kitchen-interior-design-2-c6f4f26cb.webp",
+    "title": "KItchen interior design (2)",
+    "category": "Kitchen Interiors",
+    "folders": [
+      "Kitchen Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/kitchen-interiors/kitchen-interior-design-3-ca8cc8d45.webp",
+    "title": "KItchen interior design (3)",
+    "category": "Kitchen Interiors",
+    "folders": [
+      "Kitchen Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/kitchen-interiors/kitchen-interior-design-4-48c5b88af.webp",
+    "title": "kitchen interior design (4)",
+    "category": "Kitchen Interiors",
+    "folders": [
+      "Kitchen Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/kitchen-interiors/kitchen-interior-design-5-d585d1291.webp",
+    "title": "kitchen interior design (5)",
+    "category": "Kitchen Interiors",
+    "folders": [
+      "Kitchen Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/kitchen-interiors/kitchen-interior-design-6-4727c25c7.webp",
+    "title": "kitchen interior design (6)",
+    "category": "Kitchen Interiors",
+    "folders": [
+      "Kitchen Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/kitchen-interiors/kitchen-interior-design-7-eacb7fbf2.webp",
+    "title": "kitchen interior design (7)",
+    "category": "Kitchen Interiors",
+    "folders": [
+      "Kitchen Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Kitchen Interiors",
+    "image": "./kitchen interior design.png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Kitchen Interiors"
+    ]
+  },
+  {
+    "title": "Residential Interior 01",
+    "category": "Kitchen Interiors",
+    "image": "./kitchen interior design-2.png",
+    "description": "Reception interior designed to elevate visitor experience.",
+    "tags": [
+      "Residential",
+      "Interior",
+      "Modern"
+    ],
+    "folders": [
+      "Kitchen Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/lounge-interiors/lounge-classic-interior-design-1-1-d6407cae4.webp",
+    "title": "lounge classic interior design-1 (1)",
+    "category": "Lounge Interiors",
+    "folders": [
+      "Lounge Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/lounge-interiors/lounge-classic-interior-design-1-2-8462e6b2a.webp",
+    "title": "lounge classic interior design-1 (2)",
+    "category": "Lounge Interiors",
+    "folders": [
+      "Lounge Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/lounge-interiors/lounge-classic-interior-design-1-3-eef3d69d3.webp",
+    "title": "lounge classic interior design-1 (3)",
+    "category": "Lounge Interiors",
+    "folders": [
+      "Lounge Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/lounge-interiors/lounge-interior-design-1-355ba5f67.webp",
+    "title": "lounge interior design (1)",
+    "category": "Lounge Interiors",
+    "folders": [
+      "Lounge Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/lounge-interiors/lounge-interior-design-2-d3721bf8c.webp",
+    "title": "lounge interior design (2)",
+    "category": "Lounge Interiors",
+    "folders": [
+      "Lounge Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/lounge-interiors/lounge-interior-design-3-4116bdb63.webp",
+    "title": "lounge interior design (3)",
+    "category": "Lounge Interiors",
+    "folders": [
+      "Lounge Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/lounge-interiors/lounge-interior-design-4-78e655c09.webp",
+    "title": "lounge interior design (4)",
+    "category": "Lounge Interiors",
+    "folders": [
+      "Lounge Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/marquee/marquee-elevation-design-1-ac900c183.webp",
+    "title": "marquee elevation design (1)",
+    "category": "Marquee",
+    "folders": [
+      "Marquee"
+    ]
+  },
+  {
+    "image": "./portfolio-images/marquee/marquee-elevation-design-1-4acce3a2f.webp",
+    "title": "marquee elevation design (1)",
+    "category": "Marquee",
+    "folders": [
+      "Marquee"
+    ]
+  },
+  {
+    "image": "./portfolio-images/marquee/marquee-elevation-design-1-f6e74352c.webp",
+    "title": "marquee elevation design (1)",
+    "category": "Marquee",
+    "folders": [
+      "Marquee"
+    ]
+  },
+  {
+    "image": "./portfolio-images/marquee/marquee-elevation-design-2-71cea81f9.webp",
+    "title": "marquee elevation design (2)",
+    "category": "Marquee",
+    "folders": [
+      "Marquee"
+    ],
+    "tags": [
+      "Concept",
+      "Home",
+      "New Hero 07",
+      "Residential"
+    ],
+    "description": "Architectural concept image with balanced massing and style."
+  },
+  {
+    "image": "./portfolio-images/marquee/marquee-elevation-design-2-74cec1aae.webp",
+    "title": "marquee elevation design (2)",
+    "category": "Marquee",
+    "folders": [
+      "Marquee"
+    ]
+  },
+  {
+    "image": "./portfolio-images/marquee/marquee-elevation-design-2-dc019cbe2.webp",
+    "title": "marquee elevation design (2)",
+    "category": "Marquee",
+    "folders": [
+      "Marquee"
+    ]
+  },
+  {
+    "image": "./portfolio-images/marquee/marquee-elevation-design-3-842835666.webp",
+    "title": "marquee elevation design (3)",
+    "category": "Marquee",
+    "folders": [
+      "Marquee"
+    ]
+  },
+  {
+    "image": "./portfolio-images/marquee/marquee-elevation-design-4-bc3a9e995.webp",
+    "title": "marquee elevation design (4)",
+    "category": "Marquee",
+    "folders": [
+      "Marquee"
+    ]
+  },
+  {
+    "image": "./portfolio-images/marquee/marquee-elevation-design-5-be15f7842.webp",
+    "title": "marquee elevation design (5)",
+    "category": "Marquee",
+    "folders": [
+      "Marquee"
+    ]
+  },
+  {
+    "image": "./portfolio-images/marquee/marquee-elevation-design-6-6ed716263.webp",
+    "title": "marquee elevation design (6)",
+    "category": "Marquee",
+    "folders": [
+      "Marquee"
+    ]
+  },
+  {
+    "image": "./portfolio-images/masjids/01-ps-4d49cc31c.webp",
+    "title": "01-ps",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ],
+    "tags": [
+      "Concept",
+      "Farmhouse",
+      "Residence",
+      "masjid elevation"
+    ],
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines."
+  },
+  {
+    "image": "./portfolio-images/masjids/02-2-photo-b6b6f960e.webp",
+    "title": "02_2 - Photo",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "Masjid 01",
+    "category": "Masjids",
+    "image": "./Masjid (1).png",
+    "description": "Institutional religious architecture with calm formal expression.",
+    "tags": [
+      "Institution",
+      "Masjid",
+      "Architecture"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "masjid elevation",
+    "category": "Masjids",
+    "image": "./masjid elevation.jpg",
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines.",
+    "tags": [
+      "Masjid",
+      "Farmhouse",
+      "Concept"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "masjid elevation",
+    "category": "Masjids",
+    "image": "./masjid elevation.png",
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines.",
+    "tags": [
+      "Residence",
+      "Farmhouse",
+      "Concept"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "masjid elevation",
+    "category": "Masjids",
+    "image": "./masjid elevatio-3.png",
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines.",
+    "tags": [
+      "Residence",
+      "Farmhouse",
+      "Concept"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "masjid elevation",
+    "category": "Masjids",
+    "image": "./masjid elevation 04(2).png",
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines.",
+    "tags": [
+      "Residence",
+      "Farmhouse",
+      "Concept"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "masjid elevation",
+    "category": "Masjids",
+    "image": "./masjid elevation 05 (2).png",
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines.",
+    "tags": [
+      "Residence",
+      "Farmhouse",
+      "Concept"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "masjid elevation",
+    "category": "Masjids",
+    "image": "./masjid elevation 05 (3).png",
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines.",
+    "tags": [
+      "Residence",
+      "Farmhouse",
+      "Concept"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "masjid elevation",
+    "category": "Masjids",
+    "image": "./masjid elevation 05 (4).png",
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines.",
+    "tags": [
+      "Residence",
+      "Farmhouse",
+      "Concept"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "masjid elevation",
+    "category": "Masjids",
+    "image": "./masjid elevation 05 (1).png",
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines.",
+    "tags": [
+      "Residence",
+      "Farmhouse",
+      "Concept"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "masjid elevation",
+    "category": "Masjids",
+    "image": "./masjid elevation 03.png",
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines.",
+    "tags": [
+      "Residence",
+      "Farmhouse",
+      "Concept"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "masjid elevation",
+    "category": "Masjids",
+    "image": "./masjid elevation design-2.jpg",
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines.",
+    "tags": [
+      "Residence",
+      "Farmhouse",
+      "Concept"
+    ],
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "image": "./portfolio-images/masjids/masjid-elevation-4-2cb375778.webp",
+    "title": "masjid elevation (4)",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "image": "./portfolio-images/masjids/masjid-elevation-design10-2-166760043.webp",
+    "title": "Masjid elevation design10 (2)",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "image": "./portfolio-images/masjids/masjid-elevation-design10-3-2cdb95a81.webp",
+    "title": "Masjid elevation design10 (3)",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "image": "./portfolio-images/masjids/masjid-elevation-design10-7-9b40174e1.webp",
+    "title": "Masjid elevation design10 (7)",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "image": "./portfolio-images/masjids/masjid-elevation-design-4-f91ca617c.webp",
+    "title": "Masjid elevation design (4)",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "image": "./portfolio-images/masjids/masjid-elevation-design-6-7ddc97580.webp",
+    "title": "masjid elevation design (6)",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "image": "./portfolio-images/masjids/masjid-3-07143398a.webp",
+    "title": "Masjid-3",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "image": "./portfolio-images/masjids/op-1-2-2-9b552ae65.webp",
+    "title": "op 1.2 (2)",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ],
+    "tags": [
+      "Concept",
+      "Farmhouse",
+      "Residence",
+      "masjid elevation"
+    ],
+    "description": "Elegant masjid design focused on openness, comfort and clean architectural lines."
+  },
+  {
+    "image": "./portfolio-images/masjids/op-1-3-68b70cc1c.webp",
+    "title": "op 1.3",
+    "category": "Masjids",
+    "folders": [
+      "Masjids"
+    ]
+  },
+  {
+    "title": "Monument design",
+    "category": "Monuments",
+    "image": "./monument design (1).png",
+    "description": "Premium monument design for a stronger, more memorable client experience.",
+    "tags": [
+      "Interior",
+      "Monument",
+      "Modern"
+    ],
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "title": "Monument design",
+    "category": "Monuments",
+    "image": "./monument design (2).png",
+    "description": "Premium monument design for a stronger, more memorable client experience.",
+    "tags": [
+      "Interior",
+      "Monument",
+      "Modern"
+    ],
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "title": "Monument design",
+    "category": "Monuments",
+    "image": "./monument design (3).png",
+    "description": "Premium monument design for a stronger, more memorable client experience.",
+    "tags": [
+      "Interior",
+      "Monument",
+      "Modern"
+    ],
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-1-160ae153e.webp",
+    "title": "mounment design (1)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-2-efb24a228.webp",
+    "title": "mounment design (2)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-3-a7a462995.webp",
+    "title": "mounment design (3)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-4-217ce8976.webp",
+    "title": "mounment design (4)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-5-b341a46f4.webp",
+    "title": "mounment design (5)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-6-6a7ef2c39.webp",
+    "title": "mounment design (6)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-7-fb3e6c460.webp",
+    "title": "mounment design (7)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-9-0f31b08db.webp",
+    "title": "mounment design (9)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-11-2290311b6.webp",
+    "title": "mounment design (11)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-12-905d2fda7.webp",
+    "title": "mounment design (12)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-13-8a09bab75.webp",
+    "title": "mounment design (13)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-14-a12217157.webp",
+    "title": "mounment design (14)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-15-ab36dd74f.webp",
+    "title": "mounment design (15)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-17-e0a8c3f70.webp",
+    "title": "mounment design (17)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-18-f1d326aff.webp",
+    "title": "mounment design (18)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-19-cbb14f2c8.webp",
+    "title": "mounment design (19)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-20-f6d178dd3.webp",
+    "title": "mounment design (20)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-21-3beb1fecb.webp",
+    "title": "mounment design (21)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/monuments/mounment-design-22-d1d668b47.webp",
+    "title": "mounment design (22)",
+    "category": "Monuments",
+    "folders": [
+      "Monuments"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-1-90136cc58.webp",
+    "title": "office elevation  (1)",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-2-cf9d8ce2c.webp",
+    "title": "office elevation  (2)",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-3-59f6930e7.webp",
+    "title": "office elevation  (3)",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-4-d467a6d18.webp",
+    "title": "office elevation  (4)",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-5-defaac137.webp",
+    "title": "office elevation  (5)",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-6-a01b69a3e.webp",
+    "title": "office elevation  (6)",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-7-cc6a92158.webp",
+    "title": "office elevation  (7)",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-8-3c1cb0716.webp",
+    "title": "office elevation  (8)",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-9-c6eb6cd72.webp",
+    "title": "office elevation  (9)",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-10-850e0e11c.webp",
+    "title": "office elevation  (10)",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-design-dbafc1430.webp",
+    "title": "office elevation design",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-elevations/office-elevation-design-243e3e6fa.webp",
+    "title": "office elevation design",
+    "category": "Office Elevations",
+    "folders": [
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/executive-office-interior-design-1-222463ab8.webp",
+    "title": "Executive Office Interior Design (1)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ],
+    "tags": [
+      "Executive",
+      "Executive Office Interior 01",
+      "Facade",
+      "Hero",
+      "Interior",
+      "New Hero 09",
+      "Office",
+      "Residential"
+    ],
+    "description": "Executive office interior with elegant spatial planning."
+  },
+  {
+    "image": "./portfolio-images/office-interiors/executive-office-interior-design-1-91e637893.webp",
+    "title": "Executive Office Interior Design (1)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/executive-office-interior-design-2-bb4617800.webp",
+    "title": "Executive Office Interior Design (2)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ],
+    "tags": [
+      "Executive Office Interior 02",
+      "Interior",
+      "Office",
+      "Workspace"
+    ],
+    "description": "Professional office interior concept with refined finishes."
+  },
+  {
+    "image": "./portfolio-images/office-interiors/executive-office-interior-design-3-a85c4307e.webp",
+    "title": "Executive Office Interior Design (3)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ],
+    "tags": [
+      "Executive",
+      "Executive Office Interior 03",
+      "Interior",
+      "Office"
+    ],
+    "description": "Premium office interior arrangement for executive spaces."
+  },
+  {
+    "image": "./portfolio-images/office-interiors/executive-office-interior-design-3-cfea13143.webp",
+    "title": "Executive Office Interior Design (3)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/meeting-room-interior-design-1-2bcd794e5.webp",
+    "title": "Meeting Room Interior Design (1)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/meeting-room-interior-design-2-819e15d7c.webp",
+    "title": "Meeting Room Interior Design (2)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ],
+    "tags": [
+      "Conference",
+      "Interior",
+      "Meeting Room Interior 02",
+      "Office"
+    ],
+    "description": "Modern meeting room concept with strong interior identity."
+  },
+  {
+    "image": "./portfolio-images/office-interiors/mini-office-interior-design-1-a9e68c99d.webp",
+    "title": "mini office interior design (1)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Mini",
+      "Mini Office Interior 01",
+      "Office"
+    ],
+    "description": "Compact office planning with functional circulation."
+  },
+  {
+    "image": "./portfolio-images/office-interiors/mini-office-interior-design-2-fc681d913.webp",
+    "title": "mini office interior design (2)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ],
+    "tags": [
+      "Compact",
+      "Interior",
+      "Mini Office Interior 02",
+      "Office"
+    ],
+    "description": "Small office concept with practical and elegant design language."
+  },
+  {
+    "image": "./portfolio-images/office-interiors/mini-office-interior-design-3-20aa44a44.webp",
+    "title": "mini office interior design (3)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Mini Office Interior 03",
+      "Office",
+      "Workspace"
+    ],
+    "description": "Workspace concept optimized for compact office layouts."
+  },
+  {
+    "image": "./portfolio-images/office-interiors/office-interior-design-1-cf8e71952.webp",
+    "title": "office interior design (1)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/office-interior-design-2-cea73fc04.webp",
+    "title": "office interior design (2)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/office-interior-design-3-9f0960507.webp",
+    "title": "office interior design (3)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/office-interior-design-4-db668c7e2.webp",
+    "title": "office interior design (4)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/office-interior-design-5-5187c0015.webp",
+    "title": "office interior design (5)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/office-interior-design-6-b0145d5b9.webp",
+    "title": "office interior design (6)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/office-interior-design-7-319463d88.webp",
+    "title": "office interior design (7)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/office-interior-design-8-908db375e.webp",
+    "title": "office interior design (8)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/office-reception-interior-design-3e489c1f1.webp",
+    "title": "office reception interior design",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ],
+    "tags": [
+      "Interior",
+      "Office",
+      "Office Reception Interior",
+      "Reception"
+    ],
+    "description": "Reception interior designed to create a polished first impression."
+  },
+  {
+    "image": "./portfolio-images/office-interiors/reception-interior-design-1-7c011a619.webp",
+    "title": "Reception Interior Design (1)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/reception-interior-design-2-b7299d560.webp",
+    "title": "Reception Interior Design (2)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ],
+    "tags": [
+      "Feature",
+      "Interior",
+      "Reception",
+      "Reception Interior 02"
+    ],
+    "description": "Elegant reception counter and wall treatment concept."
+  },
+  {
+    "image": "./portfolio-images/office-interiors/right-side-wall-61ba8a786.webp",
+    "title": "right side wall",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ],
+    "tags": [
+      "Design",
+      "Detail",
+      "Right Side Wall",
+      "Wall"
+    ],
+    "description": "Feature wall or side elevation detail designed with visual depth."
+  },
+  {
+    "image": "./portfolio-images/office-interiors/sales-office-interior-design-1-4ecf409f7.webp",
+    "title": "sales office interior design (1)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/office-interiors/sales-office-interior-design-2-7f660c828.webp",
+    "title": "sales office interior design (2)",
+    "category": "Office Interiors",
+    "folders": [
+      "Office Interiors"
+    ]
+  },
+  {
+    "image": "./portfolio-images/parks/cbn-water-park-view-6-adbc5a21e.webp",
+    "title": "CBN Water Park View (6)",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ]
+  },
+  {
+    "image": "./portfolio-images/parks/cbn-water-park-view-9-71ccefcb8.webp",
+    "title": "CBN Water Park View (9)",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ]
+  },
+  {
+    "image": "./portfolio-images/parks/cbn-water-park-view-15-739352e07.webp",
+    "title": "CBN Water Park View (15)",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ]
+  },
+  {
+    "image": "./portfolio-images/parks/gazebo-7eee3a8f9.webp",
+    "title": "gazebo",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ]
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-de046fa61.webp",
+    "title": "park design",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ]
+  },
+  {
+    "image": "./portfolio-images/parks/park-design23-bcb4ac825.webp",
+    "title": "park design23",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Landscape",
+      "Park",
+      "Park Design 23",
+      "Presentation"
+    ],
+    "description": "Refined park planning presentation with strong clarity."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-2-168732501.webp",
+    "title": "park design 2",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ]
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-3-45a17d3fe.webp",
+    "title": "park design 3",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Landscape",
+      "Park Design 03",
+      "Render",
+      "Site"
+    ],
+    "description": "Rendered landscape layout with strong spatial structure."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-4-e3875fa38.webp",
+    "title": "park design 4",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Landscape",
+      "Park",
+      "Park Design 04",
+      "Visualization"
+    ],
+    "description": "Park visualization showing neat site organization."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-5-237795c64.webp",
+    "title": "park design 5",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Green",
+      "Landscape",
+      "Outdoor",
+      "Park Design 05"
+    ],
+    "description": "Outdoor concept designed for visual calm and function."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-6-76dbacc6f.webp",
+    "title": "park design 6",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Landscape",
+      "Park Design 06",
+      "Planning",
+      "Render"
+    ],
+    "description": "Landscape render developed with modern site planning."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-8-f9a71a432.webp",
+    "title": "park design 8",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Landscape",
+      "Movement",
+      "Outdoor",
+      "Park Design 08"
+    ],
+    "description": "Park design concept focused on clarity and movement."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-14-ad287a1e7.webp",
+    "title": "park design 14",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Landscape",
+      "Outdoor",
+      "Park Design 14",
+      "Render"
+    ],
+    "description": "Landscape render developed for calm and functional outdoor use."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-16-f21a279d8.webp",
+    "title": "park design 16",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Green",
+      "Landscape",
+      "Park",
+      "Park Design 16"
+    ],
+    "description": "Park concept focused on open movement and greenery."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-20-d9aec4b2c.webp",
+    "title": "park design 20",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ]
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-21-5390c291f.webp",
+    "title": "park design 21",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Landscape",
+      "Park",
+      "Park Design 21",
+      "Planning"
+    ],
+    "description": "Landscape visualization with modern pathways and planting zones."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-22-1f82416e3.webp",
+    "title": "park design 22",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Landscape",
+      "Outdoor",
+      "Park Design 22",
+      "Urban"
+    ],
+    "description": "Outdoor public space concept with neat zoning."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-24-67e0b21ca.webp",
+    "title": "park design 24",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ],
+    "tags": [
+      "Creative",
+      "Landscape",
+      "Park",
+      "Park Design 24"
+    ],
+    "description": "Creative landscape planning with premium visual presentation."
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-7-cbccd66a8.webp",
+    "title": "park design (7)",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ]
+  },
+  {
+    "image": "./portfolio-images/parks/park-design-18-4acb54985.webp",
+    "title": "park design (18)",
+    "category": "Parks",
+    "folders": [
+      "Parks"
+    ]
+  },
+  {
+    "image": "./portfolio-images/pools/pool-desgn-1-741beb4f4.webp",
+    "title": "pool desgn (1)",
+    "category": "Pools",
+    "folders": [
+      "Pools"
+    ]
+  },
+  {
+    "image": "./portfolio-images/pools/pool-desgn-2-aa76fbd62.webp",
+    "title": "pool desgn (2)",
+    "category": "Pools",
+    "folders": [
+      "Pools"
+    ]
+  },
+  {
+    "image": "./portfolio-images/pools/pool-desgn-4-61626c0b3.webp",
+    "title": "pool desgn (4)",
+    "category": "Pools",
+    "folders": [
+      "Pools"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/elevation-house-design-01-51c8c0f0e.webp",
+    "title": "elevation house design 01",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/golden-hour-mediterranean-mansion-facade-b237b6499.webp",
+    "title": "Golden-Hour Mediterranean Mansion Facade",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-corner-elevation-e62c09132.webp",
+    "title": "house corner elevation",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-175a404f1.webp",
+    "title": "house elevation",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-6n-5b146f7ae.webp",
+    "title": "house elevation 6n",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-2189437b9.webp",
+    "title": "house elevation design",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Concept",
+      "Farmhouse",
+      "Residence",
+      "house elevation"
+    ],
+    "description": "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-1n-471f81e4a.webp",
+    "title": "house elevation design 1n",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Concept",
+      "Elevation",
+      "Farmhouse",
+      "House",
+      "House Elevation 01",
+      "Residence",
+      "Residential",
+      "model house elevation"
+    ],
+    "description": "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-4n-546257908.webp",
+    "title": "house elevation design 4n",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Concept",
+      "Farmhouse",
+      "Residence",
+      "model house elevation"
+    ],
+    "description": "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-1-eba4a14f3.webp",
+    "title": "house elevation design (1)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-1-5222a82c9.webp",
+    "title": "house elevation design (1)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-2-8ddaaee3a.webp",
+    "title": "house elevation design (2)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Facade",
+      "Home",
+      "House Elevation 02",
+      "Residential"
+    ],
+    "description": "Residential exterior with clean geometry and proportion."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-2-f51873c5b.webp",
+    "title": "house elevation design (2)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-3-1ec9ee3d3.webp",
+    "title": "house elevation design (3)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Exterior",
+      "House",
+      "House Elevation 03",
+      "Residential"
+    ],
+    "description": "Home frontage concept with practical and elegant styling."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-3-f818a5f6e.webp",
+    "title": "house elevation design (3)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-4-9967885c6.webp",
+    "title": "house elevation design (4)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-5-41df8612a.webp",
+    "title": "house elevation design (5)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Design",
+      "House",
+      "House Elevation 05",
+      "Residence"
+    ],
+    "description": "Contemporary residence elevation with refined layout."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-5-7d7185b3c.webp",
+    "title": "house elevation design (5)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-6-92bc75dc7.webp",
+    "title": "house elevation design (6)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Home",
+      "House Elevation 06",
+      "Residential",
+      "Urban"
+    ],
+    "description": "Stylish residential elevation concept for urban housing."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-6-a020a7ea4.webp",
+    "title": "house elevation design (6)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-7-8e95c4fbd.webp",
+    "title": "house elevation design (7)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Exterior",
+      "House",
+      "House Elevation 07",
+      "Modern"
+    ],
+    "description": "Modern home elevation with simple and balanced character."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-7-7638f6529.webp",
+    "title": "house elevation design (7)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-8-d8d1d6403.webp",
+    "title": "house elevation design (8)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Facade",
+      "House",
+      "House Elevation 08",
+      "Residence"
+    ],
+    "description": "Residential facade showing strong composition and depth."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-8-2970048cd.webp",
+    "title": "house elevation design (8)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-10-32a7afb2a.webp",
+    "title": "house elevation design (10)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Elevation",
+      "Exterior",
+      "House Elevation 10",
+      "Residential"
+    ],
+    "description": "Residential design focused on neat frontage and modern appeal."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-11-25544ca21.webp",
+    "title": "house elevation design (11)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Frontage",
+      "Home",
+      "House Elevation 11",
+      "Residential"
+    ],
+    "description": "House exterior concept with a calm architectural language."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-12-d8ec40ead.webp",
+    "title": "house elevation design (12)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ],
+    "tags": [
+      "Concept",
+      "Farmhouse",
+      "Residence",
+      "house elevation"
+    ],
+    "description": "Elegant farmhouse scheme focused on openness, comfort and clean architectural lines."
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-design-1-28b95a0f7.webp",
+    "title": "house elevation design-1",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-designs-1-e1d542c9c.webp",
+    "title": "House Elevation designs (1)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-designs-2-158b16706.webp",
+    "title": "House Elevation designs (2)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-designs-3-cb0ace9d6.webp",
+    "title": "House Elevation designs (3)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-designs-4-ef3515780.webp",
+    "title": "House Elevation designs (4)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/house-elevation-designs-5-ff722b932.webp",
+    "title": "House Elevation designs (5)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "title": "New Hero 03",
+    "category": "Residential Elevations",
+    "image": "./new-hero-3.jpeg",
+    "description": "Modern architectural render with bold exterior identity.",
+    "tags": [
+      "Residential",
+      "Exterior",
+      "Concept"
+    ],
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "title": "New Hero 04",
+    "category": "Residential Elevations",
+    "image": "./new-hero-4.jpeg",
+    "description": "Elegant home concept developed as presentation visual.",
+    "tags": [
+      "Residential",
+      "House",
+      "Render"
+    ],
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "title": "New Hero 05",
+    "category": "Residential Elevations",
+    "image": "./new-hero-5.jpeg",
+    "description": "Premium house concept with a clean and modern frontage.",
+    "tags": [
+      "Residential",
+      "Premium",
+      "Frontage"
+    ],
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "title": "New Hero 06",
+    "category": "Residential Elevations",
+    "image": "./new-hero-6.png",
+    "description": "Featured residential visual with refined architectural form.",
+    "tags": [
+      "Residential",
+      "Render",
+      "Modern"
+    ],
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "title": "New Hero 12",
+    "category": "Residential Elevations",
+    "image": "./new-hero-12.jpg",
+    "description": "Premium house concept render for portfolio showcase.",
+    "tags": [
+      "Residential",
+      "Premium",
+      "Render"
+    ],
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/ps-2-ed9f4f9f6.webp",
+    "title": "PS 2",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations",
+      "Office Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/villa-elevation-design-1-8c8b9a20d.webp",
+    "title": "Villa elevation design  (1)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/villa-elevation-design-3-d64e02463.webp",
+    "title": "Villa elevation design  (3)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/villa-elevation-design-4-88c69e58f.webp",
+    "title": "Villa elevation design  (4)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/villa-elevation-design-1-adea15359.webp",
+    "title": "Villa Elevation design- (1)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/residential-elevations/villa-elevation-design-3-5a7aafa53.webp",
+    "title": "Villa Elevation design- (3)",
+    "category": "Residential Elevations",
+    "folders": [
+      "Residential Elevations"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/kot-momin-society-main-gete-view-1-4331193fd.webp",
+    "title": "Kot Momin Society Main Gete View (1)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-1-447b4636f.webp",
+    "title": "society main gate design  (1)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-1-36a63f28c.webp",
+    "title": "society main gate design  (1)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-2-66a4fc5c7.webp",
+    "title": "society main gate design  (2)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-2-31227f852.webp",
+    "title": "society main gate design  (2)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-3-0acb2fd9d.webp",
+    "title": "society main gate design  (3)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-4-d7d630ebb.webp",
+    "title": "society main gate design  (4)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-5-c8ed0394a.webp",
+    "title": "society main gate design  (5)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-6-b878074c7.webp",
+    "title": "society main gate design  (6)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-8-09a3e7f8a.webp",
+    "title": "society main gate design  (8)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-9-cc82904e0.webp",
+    "title": "society main gate design  (9)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-10-070861027.webp",
+    "title": "society main gate design  (10)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-11-0ddf48882.webp",
+    "title": "society main gate design  (11)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-12-50706697a.webp",
+    "title": "society main gate design  (12)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-14-0e9aaa306.webp",
+    "title": "society main gate design  (14)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-16-db68ef12f.webp",
+    "title": "society main gate design  (16)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-17-e2561505c.webp",
+    "title": "society main gate design  (17)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-19-b4721d86f.webp",
+    "title": "society main gate design  (19)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-21-bcab5cf1a.webp",
+    "title": "society main gate design  (21)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-22-bea623871.webp",
+    "title": "society main gate design  (22)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-23-492f33829.webp",
+    "title": "society main gate design  (23)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  },
+  {
+    "image": "./portfolio-images/society-gates/society-main-gate-design-24-22db90834.webp",
+    "title": "society main gate design  (24)",
+    "category": "Society Gates",
+    "folders": [
+      "Society Gates"
+    ]
+  }
+];
 
     const portfolioGrid = document.getElementById("portfolioGrid");
     const filterButtons = document.getElementById("filterButtons");
@@ -1849,7 +4479,7 @@ function formatCategory(category){
       image.addEventListener("error", () => {
         card.remove();
         updateCount();
-        if(!portfolioGrid.children.length){
+        if(!portfolioGrid.querySelector(".card")){
           emptyState.classList.add("show");
         }
       });
@@ -1859,7 +4489,7 @@ function formatCategory(category){
 
     function updateCount(){
       const total = portfolioGrid.querySelectorAll(".card").length;
-      resultsCount.textContent = `${total} project${total !== 1 ? "s" : ""}`;
+      resultsCount.textContent = `${total} view${total !== 1 ? "s" : ""}`;
     }
 
     function renderPortfolio(items){
@@ -1867,13 +4497,21 @@ function formatCategory(category){
 
       if(!items.length){
         emptyState.classList.add("show");
-        resultsCount.textContent = "0 projects";
+        resultsCount.textContent = "0 views";
         return;
       }
 
       emptyState.classList.remove("show");
 
+      let previousFolder = "";
       items.forEach(item => {
+        if (activeFilter === "all" && item.category !== previousFolder) {
+          const heading = document.createElement("h2");
+          heading.textContent = item.category;
+          heading.style.gridColumn = "1 / -1";
+          portfolioGrid.appendChild(heading);
+          previousFolder = item.category;
+        }
         portfolioGrid.appendChild(createCard(item));
       });
 
@@ -1884,11 +4522,11 @@ function formatCategory(category){
       const keyword = searchInput.value.trim().toLowerCase();
 
       const filtered = portfolioItems.filter(item => {
-        const matchesCategory = activeFilter === "all" || item.category === activeFilter;
+        const matchesCategory = activeFilter === "all" || item.folders.includes(activeFilter);
 
         const textPool = [
           item.title,
-          item.category,
+          ...item.folders,
           item.description,
           ...(item.tags || [])
         ].join(" ").toLowerCase();
