@@ -49,49 +49,6 @@
       line-height:.93;
     }
 
-    .intro-splash{
-      position:fixed;
-      inset:0;
-      z-index:3000;
-      background:#efefef;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      animation:splashSlideOut 3.4s cubic-bezier(.77,0,.18,1) forwards;
-      will-change:transform, opacity;
-    }
-
-    .intro-splash-inner{
-      text-align:center;
-      transform:translateY(50px);
-      opacity:0;
-      animation:splashMoveIn 1s ease .2s forwards;
-    }
-
-    .intro-logo{
-      width:clamp(130px, 18vw, 220px);
-      margin:0 auto 12px;
-      opacity:.95;
-    }
-
-    .intro-name{
-      font-size:clamp(1.3rem, 2.6vw, 2rem);
-      letter-spacing:.16em;
-      text-transform:uppercase;
-      color:#56514b;
-      font-weight:400;
-    }
-
-    @keyframes splashMoveIn{
-      from{transform:translateY(50px);opacity:0}
-      to{transform:translateY(0);opacity:1}
-    }
-
-    @keyframes splashSlideOut{
-      0%,70%{transform:translateY(0);opacity:1;visibility:visible}
-      100%{transform:translateY(-100%);opacity:1;visibility:hidden;pointer-events:none}
-    }
-
     .site-header{
       position:fixed;
       top:0;
@@ -422,8 +379,7 @@
       position:absolute;
       inset:0;
       background:
-        linear-gradient(rgba(0,0,0,.66), rgba(0,0,0,.78)),
-        url('./portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp') center center / cover no-repeat;
+        linear-gradient(rgba(0,0,0,.66), rgba(0,0,0,.78));
       opacity:.34;
       transform:scale(1.04);
       transition:background .35s ease;
@@ -855,17 +811,10 @@
   </style>
 </head>
 <body>
-  <div class="intro-splash" aria-hidden="true">
-    <div class="intro-splash-inner">
-      <img class="intro-logo" src="./logo.png" alt="H Square Design logo">
-      <div class="intro-name">H Square Design</div>
-    </div>
-  </div>
-
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a class="site-logo" href="index.html" aria-label="H Square Design home">
-        <img class="site-logo-mark" src="./logo.png" alt="H Square Design logo">
+        <img class="site-logo-mark" src="./web-images/logo-3673e733c01101-320.webp" alt="H Square Design logo">
       </a>
 
       <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
@@ -881,7 +830,7 @@
 
     <div class="mega-top">
       <div class="container mega-bar">
-        <img class="mega-logo" src="./logo.png" alt="H Square Design logo">
+        <img class="mega-logo" src="./web-images/logo-3673e733c01101-320.webp" alt="H Square Design logo">
         <button class="mega-close" id="menuClose" aria-label="Close menu">×</button>
       </div>
     </div>
@@ -925,62 +874,62 @@
   <main>
     <section class="hero-slider" id="heroSection">
       <div class="hero-slide active">
-        <img src="./masjid elevation.png" alt="Modern architectural exterior">
+        <img srcset="./web-images/hero-17d359519fa4ae-800.webp 800w, ./web-images/hero-17d359519fa4ae-1536.webp 1536w" sizes="100vw" src="./web-images/hero-17d359519fa4ae-1536.webp" fetchpriority="high" alt="Modern architectural exterior">
         <div class="hero-overlay"></div>
       </div>
        
       <div class="hero-slide">
-        <img src="./new-hero-5.jpeg" alt="Modern building exterior">
+        <img data-srcset="./web-images/hero-2170393f962282-800.webp 800w, ./web-images/hero-2170393f962282-1632.webp 1632w" sizes="100vw" data-src="./web-images/hero-2170393f962282-1632.webp" alt="Modern building exterior">
         <div class="hero-overlay"></div>
       </div>
       
       <div class="hero-slide">
-        <img src="./bedroom interior 02 (2).jpg" alt="Modern building exterior">
+        <img data-srcset="./web-images/hero-c464a1c9ab2475-800.webp 800w, ./web-images/hero-c464a1c9ab2475-1680.webp 1680w" sizes="100vw" data-src="./web-images/hero-c464a1c9ab2475-1680.webp" alt="Modern building exterior">
         <div class="hero-overlay"></div>
       </div>
      
       <div class="hero-slide">
-        <img src="./bedroom interior 02 (1).jpg" alt="Modern building exterior">
+        <img data-srcset="./web-images/hero-227a6896a96696-800.webp 800w, ./web-images/hero-227a6896a96696-1680.webp 1680w" sizes="100vw" data-src="./web-images/hero-227a6896a96696-1680.webp" alt="Modern building exterior">
         <div class="hero-overlay"></div>
       </div>
 
       <div class="hero-slide">
-        <img src="./new-hero-12.jpg" alt="Modern building exterior">
+        <img data-srcset="./web-images/hero-c16a438a8ed00b-800.webp 800w, ./web-images/hero-c16a438a8ed00b-1680.webp 1680w" sizes="100vw" data-src="./web-images/hero-c16a438a8ed00b-1680.webp" alt="Modern building exterior">
         <div class="hero-overlay"></div>
       </div>
       
       <div class="hero-slide">
-        <img src="./portfolio-images/marquee/marquee-elevation-design-2-71cea81f9.webp" alt="Modern building exterior">
+        <img data-srcset="./web-images/hero-d24b38d166c9e7-800.webp 800w, ./web-images/hero-d24b38d166c9e7-1680.webp 1680w" sizes="100vw" data-src="./web-images/hero-d24b38d166c9e7-1680.webp" alt="Modern building exterior">
         <div class="hero-overlay"></div>
       </div>
       
       <div class="hero-slide">
-        <img src="./portfolio-images/apartments/apartment-elevation-design-5-7a3369fc6.webp" alt="Luxury house elevation">
+        <img data-srcset="./web-images/hero-23ae7e0734e44b-800.webp 800w, ./web-images/hero-23ae7e0734e44b-1536.webp 1536w" sizes="100vw" data-src="./web-images/hero-23ae7e0734e44b-1536.webp" alt="Luxury house elevation">
         <div class="hero-overlay"></div>
       </div>
 
       <div class="hero-slide">
-        <img src="./new-hero-3.jpeg" alt="Commercial architecture">
+        <img data-srcset="./web-images/hero-eaeb9d145777f7-800.webp 800w, ./web-images/hero-eaeb9d145777f7-1680.webp 1680w" sizes="100vw" data-src="./web-images/hero-eaeb9d145777f7-1680.webp" alt="Commercial architecture">
         <div class="hero-overlay"></div>
       </div>
 
       <div class="hero-slide">
-        <img src="./portfolio-images/hospitals/hospital-elevation-design-2-9cef845a0.webp" alt="Modern building exterior">
+        <img data-srcset="./web-images/hero-1d8e190613f3d8-800.webp 800w, ./web-images/hero-1d8e190613f3d8-1536.webp 1536w" sizes="100vw" data-src="./web-images/hero-1d8e190613f3d8-1536.webp" alt="Modern building exterior">
         <div class="hero-overlay"></div>
       </div>
 
       <div class="hero-slide">
-        <img src="./new-hero-4.jpeg" alt="Premium exterior facade">
+        <img data-srcset="./web-images/hero-72a3f061378352-800.webp 800w, ./web-images/hero-72a3f061378352-1664.webp 1664w" sizes="100vw" data-src="./web-images/hero-72a3f061378352-1664.webp" alt="Premium exterior facade">
         <div class="hero-overlay"></div>
       </div>
 
      <div class="hero-slide">
-        <img src="./portfolio-images/office-interiors/executive-office-interior-design-1-222463ab8.webp" alt="Modern building exterior">
+        <img data-srcset="./web-images/hero-dd6481edb1da69-800.webp 800w, ./web-images/hero-dd6481edb1da69-1680.webp 1680w" sizes="100vw" data-src="./web-images/hero-dd6481edb1da69-1680.webp" alt="Modern building exterior">
         <div class="hero-overlay"></div>
       </div>
 
       <div class="hero-slide">
-        <img src="./new-hero-6.png" alt="Luxury interior or exterior">
+        <img data-srcset="./web-images/hero-1f8ffae0bdf747-800.webp 800w, ./web-images/hero-1f8ffae0bdf747-1365.webp 1365w" sizes="100vw" data-src="./web-images/hero-1f8ffae0bdf747-1365.webp" alt="Luxury interior or exterior">
         <div class="hero-overlay"></div>
       </div>
 
@@ -1042,31 +991,42 @@
       const dots = document.querySelectorAll('.hero-dots .dot');
       let currentSlide = 0;
 
-      function showSlide(index) {
-        slides.forEach((slide, i) => {
-          slide.classList.toggle('active', i === index);
-        });
-
-        dots.forEach((dot, i) => {
-          dot.classList.toggle('active', i === index);
-        });
-
-        currentSlide = index;
+      let requestedSlide = 0;
+      let slideTimer;
+      function loadSlide(index) {
+        const image = slides[index].querySelector('img');
+        if (image.dataset.src) {
+          image.srcset = image.dataset.srcset;
+          image.src = image.dataset.src;
+          delete image.dataset.src;
+        }
+        return image;
       }
 
-      function nextSlide() {
-        currentSlide = (currentSlide + 1) % slides.length;
-        showSlide(currentSlide);
+      async function showSlide(index) {
+        requestedSlide = index;
+        clearTimeout(slideTimer);
+        const image = loadSlide(index);
+        try {
+          await image.decode();
+          if (requestedSlide !== index) return;
+          slides.forEach((slide, i) => slide.classList.toggle('active', i === index));
+          dots.forEach((dot, i) => dot.classList.toggle('active', i === index));
+          currentSlide = index;
+        } catch {
+          // Keep the current slide visible if a download fails.
+        }
+        if (requestedSlide === index && !document.hidden) {
+          slideTimer = setTimeout(() => showSlide((index + 1) % slides.length), 6500);
+        }
       }
 
-      dots.forEach((dot, index) => {
-        dot.addEventListener('click', function () {
-          showSlide(index);
-        });
+      dots.forEach((dot, index) => dot.addEventListener('click', () => showSlide(index)));
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) clearTimeout(slideTimer);
+        else showSlide(currentSlide);
       });
-
       showSlide(0);
-      setInterval(nextSlide, 6500);
 
       const menuToggle = document.getElementById('menuToggle');
       const megaMenu = document.getElementById('megaMenu');
@@ -1084,7 +1044,7 @@
 
       const menuData = {
         services: {
-          image: './portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp',
+          image: './web-images/card-354157c4092631-600.webp',
           submenu: [
             'Architecture',
             'Interior Design',
@@ -1098,9 +1058,9 @@
               tagline: 'Residential • Commercial • Institutional',
               text: 'Thoughtful architectural design focused on planning, elevation development, facade composition, and spatial clarity. We develop architectural concepts for homes, apartments, commercial buildings, and institutional projects with stronger proportion, identity, and buildable direction.',
               gallery: [
-                './portfolio-images/apartments/apartment-elevation-design-1-33960376b.webp',
-                './portfolio-images/farmhouses/farmhouse-elevation-design-1-16ab32918.webp',
-                './portfolio-images/education/school-elevation-design-3-9c1759381.webp'
+                './web-images/card-432155c62c9125-600.webp',
+                './web-images/card-67ea923363903d-600.webp',
+                './web-images/card-f725764b1aa61e-600.webp'
               ]
             },
             'Interior Design': {
@@ -1108,9 +1068,9 @@
               tagline: 'Spaces with identity and atmosphere',
               text: 'Interior design solutions for offices, homes, and branded environments with attention to furniture zoning, ceiling composition, feature walls, finishes, and a refined visual character that feels professional and complete.',
               gallery: [
-                './portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp',
-                './portfolio-images/feature-walls/feature-wall-elevation-design-1-889e0e404.webp',
-                './portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp'
+                './web-images/card-354157c4092631-600.webp',
+                './web-images/card-b789a4903d8231-600.webp',
+                './web-images/card-354157c4092631-600.webp'
               ]
             },
             'Town Planning': {
@@ -1118,9 +1078,9 @@
               tagline: 'Layout, movement, zoning, development',
               text: 'Town planning services shaped around site organization, movement systems, land use response, circulation logic, and structured development layouts for larger schemes that need clarity and long-term planning value.',
               gallery: [
-                './portfolio-images/education/school-elevation-design-3-9c1759381.webp',
-                './portfolio-images/hospitals/hospital-elevation-design-1-00873f7ec.webp',
-                './portfolio-images/farmhouses/farmhouse-elevation-design-1-16ab32918.webp'
+                './web-images/card-f725764b1aa61e-600.webp',
+                './web-images/card-eb8231866f220a-600.webp',
+                './web-images/card-67ea923363903d-600.webp'
               ]
             },
             'Landscaping': {
@@ -1128,9 +1088,9 @@
               tagline: 'Outdoor balance and environmental expression',
               text: 'Landscape concepts that strengthen the atmosphere of a project through greenery, circulation, visual layering, and outdoor planning that supports architecture while giving the space a calmer and more premium experience.',
               gallery: [
-                './portfolio-images/farmhouses/farmhouse-elevation-design-1-16ab32918.webp',
-                './portfolio-images/education/school-elevation-design-3-9c1759381.webp',
-                './portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp'
+                './web-images/card-67ea923363903d-600.webp',
+                './web-images/card-f725764b1aa61e-600.webp',
+                './web-images/card-354157c4092631-600.webp'
               ]
             },
             'Construction': {
@@ -1138,76 +1098,76 @@
               tagline: 'From concept to built execution',
               text: 'Construction support and execution guidance with attention to coordination, detailing, build accuracy, and practical implementation so that the project stays aligned with the design vision from drawing stage to site delivery.',
               gallery: [
-                './portfolio-images/feature-walls/feature-wall-elevation-design-1-889e0e404.webp',
-                './portfolio-images/apartments/apartment-elevation-design-1-33960376b.webp',
-                './portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp'
+                './web-images/card-b789a4903d8231-600.webp',
+                './web-images/card-432155c62c9125-600.webp',
+                './web-images/card-354157c4092631-600.webp'
               ]
             }
           }
         },
         portfolio: {
-          image: './portfolio-images/apartments/apartment-elevation-design-1-33960376b.webp',
+          image: './web-images/card-432155c62c9125-600.webp',
           submenu: ['Residential', 'Commercial', 'Majids', 'Institutions', 'Offices', 'Society Gates', 'Monuments', 'Landscaping', 'Town Planning', 'Construction'],
           details: {
             'Residential': {
-              image: './portfolio-images/farmhouses/farmhouse-elevation-design-1-16ab32918.webp',
+              image: './web-images/card-67ea923363903d-600.webp',
               items: ['Exterior', 'Interior']
             },
             'Commercial': {
-              image: './portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp',
+              image: './web-images/card-354157c4092631-600.webp',
               items: ['Exterior', 'Interior']
             },
             'Majids': {
-              image: './portfolio-images/education/school-elevation-design-3-9c1759381.webp',
+              image: './web-images/card-f725764b1aa61e-600.webp',
               items: ['Mosque Design']
             },
             'Institutions': {
-              image: './portfolio-images/education/school-elevation-design-3-9c1759381.webp',
+              image: './web-images/card-f725764b1aa61e-600.webp',
               items: ['Schools', 'Universities']
             },
             'Offices': {
-              image: './portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp',
+              image: './web-images/card-354157c4092631-600.webp',
               items: ['Exterior', 'Interior']
             },
             'Society Gates': {
-              image: './portfolio-images/feature-walls/feature-wall-elevation-design-1-889e0e404.webp',
+              image: './web-images/card-b789a4903d8231-600.webp',
               items: ['Gate Design']
             },
             'Monuments': {
-              image: './portfolio-images/feature-walls/feature-wall-elevation-design-1-889e0e404.webp',
+              image: './web-images/card-b789a4903d8231-600.webp',
               items: ['Monument Design']
             },
             'Landscaping': {
-              image: './portfolio-images/farmhouses/farmhouse-elevation-design-1-16ab32918.webp',
+              image: './web-images/card-67ea923363903d-600.webp',
               items: ['Landscape Projects']
             },
             'Town Planning': {
-              image: './portfolio-images/farmhouses/farmhouse-elevation-design-1-16ab32918.webp',
+              image: './web-images/card-67ea923363903d-600.webp',
               items: ['Master Planning']
             },
             'Construction': {
-              image: './portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp',
+              image: './web-images/card-354157c4092631-600.webp',
               items: ['Build Projects']
             }
           }
         },
         about: {
-          image: './portfolio-images/feature-walls/feature-wall-elevation-design-1-889e0e404.webp'
+          image: './web-images/card-b789a4903d8231-600.webp'
         },
         contact: {
-          image: './portfolio-images/hospitals/hospital-elevation-design-1-00873f7ec.webp',
+          image: './web-images/card-eb8231866f220a-600.webp',
           submenu: ['Phone', 'Email', 'Location'],
           details: {
             'Phone': {
-              image: './portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp',
+              image: './web-images/card-354157c4092631-600.webp',
               items: ['0301-4463492', '0300-4848909']
             },
             'Email': {
-              image: './portfolio-images/feature-walls/feature-wall-elevation-design-1-889e0e404.webp',
+              image: './web-images/card-b789a4903d8231-600.webp',
               items: ['hafeezbashir77@gmail.com']
             },
             'Location': {
-              image: './portfolio-images/education/school-elevation-design-3-9c1759381.webp',
+              image: './web-images/card-f725764b1aa61e-600.webp',
               items: ['18km Main Sheikhupura Road', 'Lahore']
             }
           }
@@ -1263,7 +1223,7 @@
         detailPanel.classList.remove('show');
         submenuList.innerHTML = '';
         detailList.innerHTML = '';
-        updateMenuBackground('./portfolio-images/commercial-elevations/commercial-elevation-design-1-c3bb82371.webp');
+        updateMenuBackground('./web-images/card-354157c4092631-600.webp');
       }
 
       function openMenu(){
