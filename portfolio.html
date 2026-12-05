@@ -338,6 +338,11 @@
       padding:0 0 90px;
     }
 
+    #residential-projects{scroll-margin-top:90px}
+    .featured-homes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px}
+    .featured-homes h3,.featured-homes p{margin:12px 18px;color:#fff}
+    .featured-homes .card{align-self:start}
+    .featured-homes .card img{aspect-ratio:4/3;object-fit:cover}
     .grid{
       columns:3 320px;
       column-gap:22px;
@@ -663,6 +668,10 @@
 
   <section class="portfolio">
     <div class="container">
+      <section id="residential-projects" hidden>
+        <h2>Featured residential projects</h2>
+        <div class="featured-homes" id="featuredHomes"></div>
+      </section>
       <div class="grid" id="portfolioGrid"></div>
 
       <div class="empty-state" id="emptyState">
@@ -6559,7 +6568,8 @@ function formatCategory(category){
     }
 
     function updateCount(){
-      const total = portfolioGrid.querySelectorAll(".card").length;
+      const total = portfolioGrid.querySelectorAll(".card").length
+        + (featuredSection.hidden ? 0 : featuredHomes.querySelectorAll(".card").length);
       resultsCount.textContent = `${total} view${total !== 1 ? "s" : ""}`;
     }
 
@@ -6589,6 +6599,34 @@ function formatCategory(category){
       updateCount();
     }
 
+    const featuredSection = document.getElementById("residential-projects");
+    const featuredHomes = document.getElementById("featuredHomes");
+    const featuredDetails = new Map([
+      ["Golden-Hour Mediterranean Mansion Facade", ["Mediterranean residence", "Exterior rendering showing arched windows, balconies and a tiled roof."]],
+      ["house corner elevation", ["Contemporary corner house", "Two-street elevation study with deep balcony frames and a covered car porch."]],
+      ["Villa elevation design  (1)", ["Villa with a columned balcony", "Front elevation rendering with a columned balcony and patterned screens."]]
+    ]);
+    for (const [title, [heading, description]] of featuredDetails) {
+      const item = portfolioItems.find(project => project.title === title && project.category === "Residential Elevations");
+      if (!item) continue;
+      const card = createCard(item);
+      card.querySelector("img").alt = heading;
+      const name = document.createElement("h3");
+      name.textContent = heading;
+      const caption = document.createElement("p");
+      caption.textContent = description;
+      card.append(name, caption);
+      card.tabIndex = 0;
+      card.setAttribute("role", "button");
+      card.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          card.click();
+        }
+      });
+      featuredHomes.appendChild(card);
+    }
+
     function filterAndSearch(){
       const keyword = searchInput.value.trim().toLowerCase();
 
@@ -6605,7 +6643,13 @@ function formatCategory(category){
         return matchesCategory && textPool.includes(keyword);
       });
 
-      renderPortfolio(filtered);
+      const showFeatures = activeFilter === "Residential Elevations" && !keyword;
+      featuredSection.hidden = !showFeatures;
+      if (showFeatures) {
+        renderPortfolio(filtered.filter(item => !featuredDetails.has(item.title)));
+      } else {
+        renderPortfolio(filtered);
+      }
     }
 
     buttons.forEach(btn => {
@@ -6613,6 +6657,11 @@ function formatCategory(category){
         buttons.forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
         activeFilter = btn.dataset.filter;
+        const url = new URL(location.href);
+        if (activeFilter === "Residential Elevations") url.searchParams.set("category", "residential");
+        else url.searchParams.delete("category");
+        if (url.hash === "#residential-projects") url.hash = "";
+        history.replaceState(null, "", url);
         filterAndSearch();
       });
     });
@@ -6640,7 +6689,11 @@ function formatCategory(category){
       }
     });
 
-    renderPortfolio(portfolioItems);
+    if (new URLSearchParams(location.search).get("category") === "residential") {
+      activeFilter = "Residential Elevations";
+      buttons.forEach(button => button.classList.toggle("active", button.dataset.filter === activeFilter));
+    }
+    filterAndSearch();
   </script>
 </body>
 </html>
