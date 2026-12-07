@@ -842,7 +842,11 @@
   .hero-dots .dot.active::before{background:#fff}
   .mega-close{min-width:44px;min-height:44px}
   .submenu-item,.detail-item{min-height:24px}
-  .whatsapp-btn{animation:none;box-shadow:0 0 12px rgba(37,211,102,.22)}
+  .whatsapp-btn{position:relative;isolation:isolate;animation:whatsappPulse 1.8s ease-in-out infinite;box-shadow:0 0 12px rgba(37,211,102,.22)}
+  .whatsapp-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 18px rgba(37,211,102,.45);pointer-events:none;animation:whatsappGlow 1.8s ease-in-out infinite}
+  @keyframes whatsappPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+  @keyframes whatsappGlow{0%,100%{opacity:0}50%{opacity:1}}
+  @media(prefers-reduced-motion:reduce){.whatsapp-btn,.whatsapp-btn::after{animation:none}}
   @media(prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     .hero-slide img{animation:none}
