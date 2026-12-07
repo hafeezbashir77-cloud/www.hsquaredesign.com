@@ -833,6 +833,22 @@
   }
 }
   </style>
+  <style>
+  /* Accessible controls: preserve visible slide markers. */
+  .hero-dots{gap:0}
+  .hero-dots .dot{position:relative;width:28px;height:28px;border:0;background:transparent;display:grid;place-items:center}
+  .hero-dots .dot.active{background:transparent}
+  .hero-dots .dot::before{content:"";width:10px;height:10px;border:1px solid rgba(255,255,255,.7);border-radius:2px}
+  .hero-dots .dot.active::before{background:#fff}
+  .mega-close{min-width:44px;min-height:44px}
+  .submenu-item,.detail-item{min-height:24px}
+  .whatsapp-btn{animation:none;box-shadow:0 0 12px rgba(37,211,102,.22)}
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .hero-slide img{animation:none}
+    .hero-slide{transition:none}
+  }
+</style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://www.hsquaredesign.pk/#business","name":"H-Square Design","alternateName":"H Square Design","url":"https://www.hsquaredesign.pk/","description":"H-Square Design is a Lahore architecture and interior design studio offering house plans, elevations, commercial design, 3D visualization and working drawings.","telephone":"+923014463492","email":"hafeezbashir77@gmail.com","logo":"https://www.hsquaredesign.pk/web-images/logo-3673e733c01101-320.webp","image":"https://www.hsquaredesign.pk/web-images/hero-17d359519fa4ae-1536.webp","address":{"@type":"PostalAddress","streetAddress":"18km Main Sheikhupura Road","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Country","name":"Pakistan"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Design services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Residential Projects","url":"https://www.hsquaredesign.pk/residential-architecture.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Commercial Projects","url":"https://www.hsquaredesign.pk/commercial-architecture.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Interior Design","url":"https://www.hsquaredesign.pk/interior-design-lahore.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Architectural Working Drawings","url":"https://www.hsquaredesign.pk/architectural-working-drawings.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Town Planning","url":"https://www.hsquaredesign.pk/town-planning.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"3D Architectural Visualization","url":"https://www.hsquaredesign.pk/3d-architectural-visualization.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Landscaping"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Construction Support"}}]}}</script>
 <link rel="icon" type="image/webp" href="/web-images/logo-3673e733c01101-320.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.hsquaredesign.pk/#website","url":"https://www.hsquaredesign.pk/","name":"H-Square Design","alternateName":"H Square Design","publisher":{"@id":"https://www.hsquaredesign.pk/#business"}}</script>
 </head>
