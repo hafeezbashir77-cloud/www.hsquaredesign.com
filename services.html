@@ -521,12 +521,29 @@ scroll-behavior:smooth;
     min-width:200px;
   }
 }
-      #pricing .fee-scroll {overflow-x:auto;margin:1rem 0 1.5rem}
-    #pricing table {border-collapse:separate;border-spacing:0;width:100%;min-width:57rem;font-size:.9rem;font-variant-numeric:tabular-nums}
-    #pricing th,#pricing td {padding:.65rem;border-bottom:1px solid var(--soft-line);text-align:right}
-    #pricing thead th {vertical-align:bottom;color:var(--accent-text)}
-    #pricing th[scope="colgroup"] {text-align:center}
-    #pricing th[rowspan]:first-child,#pricing tbody th {position:sticky;left:0;background:var(--panel);text-align:left;min-width:7rem}
+    #pricing .package-card{max-width:65rem;margin:0 auto}
+    #pricing .package-title{font-family:var(--sans);font-size:clamp(1.3rem,2.3vw,1.65rem);margin:0 0 .5rem}
+    #pricing .package-description{margin:0 0 1rem;max-width:none}
+    #pricing table{border-collapse:collapse;width:100%;font-size:1rem;font-variant-numeric:tabular-nums}
+    #pricing th,#pricing td{padding:.8rem .15rem;border-bottom:1px solid var(--soft-line);text-align:left;overflow-wrap:normal}
+    #pricing th:last-child,#pricing td:last-child{text-align:right;white-space:nowrap}
+    #pricing thead th{color:var(--accent-text);font-size:.92rem}
+    #pricing tbody th{font-weight:400}
+    #pricing tbody tr:last-child>*{border-bottom:0}
+    #pricing .package-inclusions{border-top:1px solid var(--soft-line);border-bottom:1px solid var(--soft-line);padding:1.5rem 0;margin:1.5rem 0}
+    #pricing .package-inclusions h3{font-family:var(--sans);font-size:1.2rem;margin:0 0 1rem}
+    #pricing .package-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+    #pricing .package-grid h4{font-family:var(--sans);font-size:1rem;color:var(--accent-text);margin:0 0 .65rem}
+    #pricing .package-list{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+    #pricing .package-list li{display:flex;align-items:flex-start;gap:.65rem;line-height:1.5}
+    #pricing .package-check{display:inline-flex;flex:none;align-items:center;justify-content:center;width:1rem;height:1rem;margin-top:.2rem;border-radius:50%;background:#176a43;color:#fff;font-size:.7rem;font-weight:bold}
+    #pricing .package-message{padding:1rem;background:rgba(255,255,255,.025);border-radius:12px;margin-bottom:1rem}
+    #pricing .package-message p{margin:.35rem 0 0;max-width:none}
+    #pricing .package-cta{display:flex;width:100%;background:var(--accent-text);color:#111;font-weight:700;text-align:center}
+    #pricing .package-cta:hover{background:var(--accent)}
+    #pricing .package-notes{font-size:.9rem;margin:1rem 0 0;max-width:none}
+    #pricing .other-fees{max-width:65rem;margin:1rem auto 0}
+    @media(max-width:640px){#pricing .package-grid{grid-template-columns:1fr;gap:1.25rem}#pricing th,#pricing td{font-size:.9rem;padding:.7rem .1rem}#pricing .package-card,#pricing .other-fees{padding:20px}}
     </style>
 <link rel="icon" type="image/webp" href="/web-images/logo-3673e733c01101-320.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.hsquaredesign.pk/services.html#page","url":"https://www.hsquaredesign.pk/services.html","name":"Services","isPartOf":{"@id":"https://www.hsquaredesign.pk/#website"},"about":{"@id":"https://www.hsquaredesign.pk/#business"}}</script>
 </head>
@@ -689,28 +706,53 @@ scroll-behavior:smooth;
       </article>
     </section>
     <section class="container" id="pricing" aria-labelledby="pricing-heading" style="padding:0 0 48px;scroll-margin-top:7rem">
-      <div class="service-copy">
+      <div class="service-copy package-card">
         <h2 id="pricing-heading" style="max-width:none">Pricing</h2>
-        <h3>Residential drawing packages by plot size</h3>
-        <p>All fees are in Pakistani rupees. On smaller screens, scroll across the table to view all services.</p>
-        <div class="fee-scroll" role="region" aria-label="Residential package fees by plot size" tabindex="0">
-          <table aria-label="Residential service fees in PKR">
-            <colgroup span="1"></colgroup><colgroup span="4"></colgroup><colgroup span="4"></colgroup><colgroup span="1"></colgroup>
-            <thead>
-              <tr><th scope="col" rowspan="2">Plot size</th><th scope="colgroup" colspan="4">Architecture &amp; design</th><th scope="colgroup" colspan="4">Engineering drawings &amp; BOQ</th><th scope="col" rowspan="2">Total package fee</th></tr>
-              <tr><th scope="col">Design proposals &amp; furniture layout plans</th><th scope="col">3D front elevation</th><th scope="col">Complete architectural working drawings</th><th scope="col">Subtotal</th><th scope="col">Electrical &amp; plumbing drawings</th><th scope="col">Structural drawings</th><th scope="col">Grey structure BOQ</th><th scope="col">Subtotal</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">Up to 4 Marla</th><td>8,000</td><td>6,000</td><td>10,000</td><td>24,000</td><td>6,000</td><td>6,000</td><td>4,000</td><td>16,000</td><td><strong>40,000</strong></td></tr>
-              <tr><th scope="row">5 Marla</th><td>10,000</td><td>7,500</td><td>12,500</td><td>30,000</td><td>7,500</td><td>7,500</td><td>5,000</td><td>20,000</td><td><strong>50,000</strong></td></tr>
-              <tr><th scope="row">8 Marla</th><td>15,000</td><td>11,250</td><td>18,750</td><td>45,000</td><td>11,250</td><td>11,250</td><td>7,500</td><td>30,000</td><td><strong>75,000</strong></td></tr>
-              <tr><th scope="row">10 Marla</th><td>19,000</td><td>14,250</td><td>23,750</td><td>57,000</td><td>14,250</td><td>14,250</td><td>9,500</td><td>38,000</td><td><strong>95,000</strong></td></tr>
-              <tr><th scope="row">14 Marla</th><td>26,000</td><td>19,500</td><td>32,500</td><td>78,000</td><td>19,500</td><td>19,500</td><td>13,000</td><td>52,000</td><td><strong>130,000</strong></td></tr>
-              <tr><th scope="row">20 Marla / 1 Kanal</th><td>38,000</td><td>28,500</td><td>47,500</td><td>114,000</td><td>28,500</td><td>28,500</td><td>19,000</td><td>76,000</td><td><strong>190,000</strong></td></tr>
-            </tbody>
-          </table>
+        <h3 class="package-title">Residential Design Packages</h3>
+        <p class="package-description">Complete Design &amp; Construction Drawing Solutions</p>
+        <table aria-label="Residential complete package fees in Pakistani rupees">
+          <thead><tr><th scope="col">Plot Size</th><th scope="col">Complete Package Fee</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Up to 4 Marla</th><td><strong>Rs. 40,000/-</strong></td></tr>
+            <tr><th scope="row">5 Marla</th><td><strong>Rs. 50,000/-</strong></td></tr>
+            <tr><th scope="row">8 Marla</th><td><strong>Rs. 75,000/-</strong></td></tr>
+            <tr><th scope="row">10 Marla</th><td><strong>Rs. 95,000/-</strong></td></tr>
+            <tr><th scope="row">14 Marla</th><td><strong>Rs. 130,000/-</strong></td></tr>
+            <tr><th scope="row">20 Marla / 1 Kanal</th><td><strong>Rs. 190,000/-</strong></td></tr>
+          </tbody>
+        </table>
+        <div class="package-inclusions">
+          <h3>What's Included in Every Package?</h3>
+          <div class="package-grid">
+            <div>
+              <h4>Architecture &amp; Design</h4>
+              <ul class="package-list">
+                <li><span class="package-check" aria-hidden="true">&#10003;</span><span>Design proposals</span></li>
+                <li><span class="package-check" aria-hidden="true">&#10003;</span><span>Furniture layout plans</span></li>
+                <li><span class="package-check" aria-hidden="true">&#10003;</span><span>Qibla orientation</span></li>
+                <li><span class="package-check" aria-hidden="true">&#10003;</span><span>3D front elevation</span></li>
+                <li><span class="package-check" aria-hidden="true">&#10003;</span><span>Complete architectural working drawings</span></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Engineering &amp; Cost Estimation</h4>
+              <ul class="package-list">
+                <li><span class="package-check" aria-hidden="true">&#10003;</span><span>Electrical drawings</span></li>
+                <li><span class="package-check" aria-hidden="true">&#10003;</span><span>Plumbing drawings</span></li>
+                <li><span class="package-check" aria-hidden="true">&#10003;</span><span>Structural drawings</span></li>
+                <li><span class="package-check" aria-hidden="true">&#10003;</span><span><strong>Grey structure BOQ</strong></span></li>
+              </ul>
+            </div>
+          </div>
         </div>
-        <p>Furniture layouts include a review of Qibla orientation. Architectural working drawings cover floor plans, elevations, sections, door and window schedules, tile layouts, stairs and boundary wall details. We prepare the grey structure BOQ once the layout and structural drawings are final. The BOQ fee covers the estimate itself. Construction materials and labour are budgeted separately.</p>
+        <div class="package-message">
+          <strong>Design Better. Build Smarter.</strong>
+          <p>Complete drawings and grey structure cost estimation to help you plan your construction with confidence.</p>
+        </div>
+        <a class="service-link package-cta" href="contact.html">Request a Quotation</a>
+        <p class="package-notes">Furniture layouts include a review of Qibla orientation. Architectural working drawings cover floor plans, elevations, sections, door and window schedules, tile layouts, stairs and boundary wall details. We prepare the grey structure BOQ once the layout and structural drawings are final. The BOQ fee covers the estimate itself. Construction materials and labour are budgeted separately.</p>
+      </div>
+      <div class="service-copy other-fees">
         <h3>Interior and commercial design fees</h3>
         <p>Interior design starts at PKR 60 per sq ft of covered area and can include furniture layouts, room views and joinery details. Commercial architecture starts at PKR 30 per sq ft. We confirm the area and drawings in your project quotation.</p>
         <a class="service-link" href="contact.html">Request a quotation</a>
