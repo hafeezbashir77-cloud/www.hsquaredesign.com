@@ -1263,6 +1263,24 @@
         'Lahore': 'contact.html'
       };
 
+      const portfolioCategoryLinks = {
+        Residential: {Exterior: "residential", Interior: "house-interiors"},
+        Commercial: {Exterior: "commercial-elevations", Interior: "commercial-interiors"},
+        Majids: {"Mosque Design": "masjids"},
+        Institutions: {Schools: "education&q=school", Universities: "education&q=university"},
+        Offices: {Exterior: "office-elevations", Interior: "office-interiors"},
+        "Society Gates": {"Gate Design": "society-gates"},
+        Monuments: {"Monument Design": "monuments"},
+        Landscaping: {"Landscape Projects": "landscaping"}
+      };
+      function portfolioDetailLink(section, item){
+        const category = portfolioCategoryLinks[section]?.[item];
+        if (category) return "portfolio.html?category=" + category + "#portfolioGrid";
+        if (section === "Town Planning") return "services.html#town-planning";
+        if (section === "Construction") return "services.html#construction";
+        return "portfolio.html";
+      }
+
       function updateMenuBackground(imagePath){
         megaBg.style.background = `linear-gradient(rgba(0,0,0,.66), rgba(0,0,0,.78)), url('${imagePath}') center center / cover no-repeat`;
       }
@@ -1336,7 +1354,10 @@
             const items = detailData.items || [];
 
             detailList.innerHTML = items.map((item, index) => {
-              const link = pageLinks[item] || '#';
+              const link = mainKey === 'portfolio' ? portfolioDetailLink(subKey, item) :
+                mainKey === 'contact' && subKey === 'Phone' ? 'tel:+92' + item.replace(/\D/g, '').slice(1) :
+                mainKey === 'contact' && subKey === 'Email' ? 'mailto:' + item :
+                pageLinks[item] || '#';
               return `
                 <button class="detail-item ${index === 0 ? 'active' : ''}" data-link="${link}">
                   ${item}
@@ -1416,6 +1437,13 @@
                 return;
               }
 
+              if (mainKey === 'portfolio') {
+                const detailItems = menuData.portfolio.details[btn.dataset.sub]?.items || [];
+                if (detailItems.length === 1) {
+                  window.location.href = portfolioDetailLink(btn.dataset.sub, detailItems[0]);
+                  return;
+                }
+              }
               renderDetails(mainKey, btn.dataset.sub);
             });
           });
