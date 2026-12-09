@@ -521,19 +521,13 @@ scroll-behavior:smooth;
     min-width:200px;
   }
 }
-      #pricing .res-fee {border-top:1px solid var(--soft-line)}
-    #pricing .res-fee summary {cursor:pointer;padding:14px 0;color:var(--accent-text)}
-    #pricing .res-fee summary span {margin-right:.75rem}
-    #pricing .res-fee summary strong {white-space:nowrap;font-variant-numeric:tabular-nums}
-    #pricing .res-fee-items {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem 2rem;padding:0 0 1.25rem}
-    #pricing table {width:100%;border-collapse:collapse;font-size:.95rem}
-    #pricing caption {text-align:left;font-weight:bold;padding:.5rem 0}
-    #pricing th,#pricing td {padding:.45rem 0;border-bottom:1px solid var(--soft-line)}
-    #pricing th {text-align:left;font-weight:normal}
-    #pricing td {text-align:right;padding-left:.65rem;font-variant-numeric:tabular-nums}
-    #pricing tfoot th,#pricing tfoot td {font-weight:bold}
-    #pricing .res-fee + p {margin-top:1rem}
-  </style>
+      #pricing .fee-scroll {overflow-x:auto;margin:1rem 0 1.5rem}
+    #pricing table {border-collapse:separate;border-spacing:0;width:100%;min-width:67rem;font-size:.9rem;font-variant-numeric:tabular-nums}
+    #pricing th,#pricing td {padding:.65rem;border-bottom:1px solid var(--soft-line);text-align:right}
+    #pricing thead th {vertical-align:bottom;color:var(--accent-text)}
+    #pricing th[scope="colgroup"] {text-align:center}
+    #pricing th[rowspan]:first-child,#pricing tbody th {position:sticky;left:0;background:var(--panel);text-align:left;min-width:7rem}
+    </style>
 <link rel="icon" type="image/webp" href="/web-images/logo-3673e733c01101-320.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.hsquaredesign.pk/services.html#page","url":"https://www.hsquaredesign.pk/services.html","name":"Services","isPartOf":{"@id":"https://www.hsquaredesign.pk/#website"},"about":{"@id":"https://www.hsquaredesign.pk/#business"}}</script>
 </head>
 <body>
@@ -698,157 +692,24 @@ scroll-behavior:smooth;
       <div class="service-copy">
         <h2 id="pricing-heading" style="max-width:none">Pricing</h2>
         <h3>Residential drawing packages by plot size</h3>
-        <p>Select a plot size to see how the complete design fee is divided. Each package covers the eight services below. All amounts are in Pakistani rupees.</p>
-        <details class="res-fee">
-          <summary><span>Up to 4 Marla</span> <strong>PKR 40,000</strong></summary>
-          <div class="res-fee-items">
-            <table>
-              <caption>Architecture &amp; design</caption>
-              <tbody>
-                <tr><th scope="row">Design proposals</th><td>6,000</td></tr>
-                <tr><th scope="row">Furniture layout plans</th><td>2,000</td></tr>
-                <tr><th scope="row">3D front elevation</th><td>6,000</td></tr>
-                <tr><th scope="row">Complete architectural working drawings</th><td>10,000</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>24,000</td></tr></tfoot>
-            </table>
-            <table>
-              <caption>Engineering drawings &amp; estimation</caption>
-              <tbody>
-                <tr><th scope="row">Electrical drawings</th><td>2,800</td></tr>
-                <tr><th scope="row">Plumbing drawings</th><td>3,200</td></tr>
-                <tr><th scope="row">Structural drawings</th><td>6,000</td></tr>
-                <tr><th scope="row">Grey structure BOQ</th><td>4,000</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>16,000</td></tr></tfoot>
-            </table>
-          </div>
-        </details>
-        <details class="res-fee" open>
-          <summary><span>5 Marla</span> <strong>PKR 50,000</strong></summary>
-          <div class="res-fee-items">
-            <table>
-              <caption>Architecture &amp; design</caption>
-              <tbody>
-                <tr><th scope="row">Design proposals</th><td>7,500</td></tr>
-                <tr><th scope="row">Furniture layout plans</th><td>2,500</td></tr>
-                <tr><th scope="row">3D front elevation</th><td>7,500</td></tr>
-                <tr><th scope="row">Complete architectural working drawings</th><td>12,500</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>30,000</td></tr></tfoot>
-            </table>
-            <table>
-              <caption>Engineering drawings &amp; estimation</caption>
-              <tbody>
-                <tr><th scope="row">Electrical drawings</th><td>3,500</td></tr>
-                <tr><th scope="row">Plumbing drawings</th><td>4,000</td></tr>
-                <tr><th scope="row">Structural drawings</th><td>7,500</td></tr>
-                <tr><th scope="row">Grey structure BOQ</th><td>5,000</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>20,000</td></tr></tfoot>
-            </table>
-          </div>
-        </details>
-        <details class="res-fee">
-          <summary><span>8 Marla</span> <strong>PKR 75,000</strong></summary>
-          <div class="res-fee-items">
-            <table>
-              <caption>Architecture &amp; design</caption>
-              <tbody>
-                <tr><th scope="row">Design proposals</th><td>11,250</td></tr>
-                <tr><th scope="row">Furniture layout plans</th><td>3,750</td></tr>
-                <tr><th scope="row">3D front elevation</th><td>11,250</td></tr>
-                <tr><th scope="row">Complete architectural working drawings</th><td>18,750</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>45,000</td></tr></tfoot>
-            </table>
-            <table>
-              <caption>Engineering drawings &amp; estimation</caption>
-              <tbody>
-                <tr><th scope="row">Electrical drawings</th><td>5,250</td></tr>
-                <tr><th scope="row">Plumbing drawings</th><td>6,000</td></tr>
-                <tr><th scope="row">Structural drawings</th><td>11,250</td></tr>
-                <tr><th scope="row">Grey structure BOQ</th><td>7,500</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>30,000</td></tr></tfoot>
-            </table>
-          </div>
-        </details>
-        <details class="res-fee">
-          <summary><span>10 Marla</span> <strong>PKR 95,000</strong></summary>
-          <div class="res-fee-items">
-            <table>
-              <caption>Architecture &amp; design</caption>
-              <tbody>
-                <tr><th scope="row">Design proposals</th><td>14,250</td></tr>
-                <tr><th scope="row">Furniture layout plans</th><td>4,750</td></tr>
-                <tr><th scope="row">3D front elevation</th><td>14,250</td></tr>
-                <tr><th scope="row">Complete architectural working drawings</th><td>23,750</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>57,000</td></tr></tfoot>
-            </table>
-            <table>
-              <caption>Engineering drawings &amp; estimation</caption>
-              <tbody>
-                <tr><th scope="row">Electrical drawings</th><td>6,650</td></tr>
-                <tr><th scope="row">Plumbing drawings</th><td>7,600</td></tr>
-                <tr><th scope="row">Structural drawings</th><td>14,250</td></tr>
-                <tr><th scope="row">Grey structure BOQ</th><td>9,500</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>38,000</td></tr></tfoot>
-            </table>
-          </div>
-        </details>
-        <details class="res-fee">
-          <summary><span>14 Marla</span> <strong>PKR 130,000</strong></summary>
-          <div class="res-fee-items">
-            <table>
-              <caption>Architecture &amp; design</caption>
-              <tbody>
-                <tr><th scope="row">Design proposals</th><td>19,500</td></tr>
-                <tr><th scope="row">Furniture layout plans</th><td>6,500</td></tr>
-                <tr><th scope="row">3D front elevation</th><td>19,500</td></tr>
-                <tr><th scope="row">Complete architectural working drawings</th><td>32,500</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>78,000</td></tr></tfoot>
-            </table>
-            <table>
-              <caption>Engineering drawings &amp; estimation</caption>
-              <tbody>
-                <tr><th scope="row">Electrical drawings</th><td>9,100</td></tr>
-                <tr><th scope="row">Plumbing drawings</th><td>10,400</td></tr>
-                <tr><th scope="row">Structural drawings</th><td>19,500</td></tr>
-                <tr><th scope="row">Grey structure BOQ</th><td>13,000</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>52,000</td></tr></tfoot>
-            </table>
-          </div>
-        </details>
-        <details class="res-fee">
-          <summary><span>20 Marla / 1 Kanal</span> <strong>PKR 190,000</strong></summary>
-          <div class="res-fee-items">
-            <table>
-              <caption>Architecture &amp; design</caption>
-              <tbody>
-                <tr><th scope="row">Design proposals</th><td>28,500</td></tr>
-                <tr><th scope="row">Furniture layout plans</th><td>9,500</td></tr>
-                <tr><th scope="row">3D front elevation</th><td>28,500</td></tr>
-                <tr><th scope="row">Complete architectural working drawings</th><td>47,500</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>114,000</td></tr></tfoot>
-            </table>
-            <table>
-              <caption>Engineering drawings &amp; estimation</caption>
-              <tbody>
-                <tr><th scope="row">Electrical drawings</th><td>13,300</td></tr>
-                <tr><th scope="row">Plumbing drawings</th><td>15,200</td></tr>
-                <tr><th scope="row">Structural drawings</th><td>28,500</td></tr>
-                <tr><th scope="row">Grey structure BOQ</th><td>19,000</td></tr>
-              </tbody>
-              <tfoot><tr><th scope="row">Subtotal</th><td>76,000</td></tr></tfoot>
-            </table>
-          </div>
-        </details>
+        <p>All fees are in Pakistani rupees. On smaller screens, scroll across the table to view all services.</p>
+        <div class="fee-scroll" role="region" aria-label="Residential package fees by plot size" tabindex="0">
+          <table aria-label="Residential service fees in PKR">
+            <colgroup span="1"></colgroup><colgroup span="5"></colgroup><colgroup span="5"></colgroup><colgroup span="1"></colgroup>
+            <thead>
+              <tr><th scope="col" rowspan="2">Plot size</th><th scope="colgroup" colspan="5">Architecture &amp; design</th><th scope="colgroup" colspan="5">Engineering drawings &amp; BOQ</th><th scope="col" rowspan="2">Total package fee</th></tr>
+              <tr><th scope="col">Design proposals</th><th scope="col">Furniture layout plans</th><th scope="col">3D front elevation</th><th scope="col">Complete architectural working drawings</th><th scope="col">Subtotal</th><th scope="col">Electrical drawings</th><th scope="col">Plumbing drawings</th><th scope="col">Structural drawings</th><th scope="col">Grey structure BOQ</th><th scope="col">Subtotal</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Up to 4 Marla</th><td>6,000</td><td>2,000</td><td>6,000</td><td>10,000</td><td>24,000</td><td>2,800</td><td>3,200</td><td>6,000</td><td>4,000</td><td>16,000</td><td><strong>40,000</strong></td></tr>
+              <tr><th scope="row">5 Marla</th><td>7,500</td><td>2,500</td><td>7,500</td><td>12,500</td><td>30,000</td><td>3,500</td><td>4,000</td><td>7,500</td><td>5,000</td><td>20,000</td><td><strong>50,000</strong></td></tr>
+              <tr><th scope="row">8 Marla</th><td>11,250</td><td>3,750</td><td>11,250</td><td>18,750</td><td>45,000</td><td>5,250</td><td>6,000</td><td>11,250</td><td>7,500</td><td>30,000</td><td><strong>75,000</strong></td></tr>
+              <tr><th scope="row">10 Marla</th><td>14,250</td><td>4,750</td><td>14,250</td><td>23,750</td><td>57,000</td><td>6,650</td><td>7,600</td><td>14,250</td><td>9,500</td><td>38,000</td><td><strong>95,000</strong></td></tr>
+              <tr><th scope="row">14 Marla</th><td>19,500</td><td>6,500</td><td>19,500</td><td>32,500</td><td>78,000</td><td>9,100</td><td>10,400</td><td>19,500</td><td>13,000</td><td>52,000</td><td><strong>130,000</strong></td></tr>
+              <tr><th scope="row">20 Marla / 1 Kanal</th><td>28,500</td><td>9,500</td><td>28,500</td><td>47,500</td><td>114,000</td><td>13,300</td><td>15,200</td><td>28,500</td><td>19,000</td><td>76,000</td><td><strong>190,000</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
         <p>Furniture layouts include a review of Qibla orientation. Architectural working drawings cover floor plans, elevations, sections, door and window schedules, tile layouts, stairs and boundary wall details. We prepare the grey structure BOQ once the layout and structural drawings are final. The BOQ fee covers the estimate itself. Construction materials and labour are budgeted separately.</p>
         <h3>Interior and commercial design fees</h3>
         <p>Interior design starts at PKR 60 per sq ft of covered area and can include furniture layouts, room views and joinery details. Commercial architecture starts at PKR 30 per sq ft. We confirm the area and drawings in your project quotation.</p>
