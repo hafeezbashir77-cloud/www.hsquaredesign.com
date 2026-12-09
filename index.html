@@ -888,6 +888,7 @@
             <button class="menu-item" data-main="about">About Us</button>
             <button class="menu-item" data-main="services">Services</button>
             <button class="menu-item" data-main="portfolio">Portfolio</button>
+            <button class="menu-item" data-main="pricing">Pricing</button>
             <button class="menu-item" data-main="contact">Contact</button>
           </div>
         </div>
@@ -1099,7 +1100,6 @@
             'Town Planning',
             'Landscaping',
             'Construction',
-            'Pricing',
             'Cost Estimation / BOQ'
           ],
           details: {
@@ -1406,7 +1406,6 @@
                   'Town Planning': 'town-planning',
                   'Landscaping': 'landscaping',
                   'Construction': 'construction',
-                  'Pricing': 'pricing',
                   'Cost Estimation / BOQ': 'cost-estimation-boq'
                 };
 
@@ -1443,6 +1442,11 @@
           const name = btn.textContent.trim();
           if (name === 'About Us') {
             window.location.href = 'about.html';
+            return;
+          }
+
+          if (btn.dataset.main === 'pricing') {
+            window.location.href = 'services.html#pricing';
             return;
           }
 
