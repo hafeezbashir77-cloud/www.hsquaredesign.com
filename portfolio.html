@@ -377,7 +377,7 @@
       padding:0 0 90px;
     }
 
-    #residential-projects{scroll-margin-top:90px}
+    #residential-projects,#portfolioGrid{scroll-margin-top:90px}
     .featured-homes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px}
     .featured-homes h3,.featured-homes p{margin:12px 18px;color:#fff}
     .featured-homes .card{align-self:start}
@@ -7010,6 +7010,14 @@
     const viewerClose = document.getElementById("viewerClose");
 
     let activeFilter = "all";
+    const categorySlug = value => value === "Residential Elevations" ? "residential" : value.toLowerCase().replace(/\s+/g, "-");
+    const categoryFromSlug = new Map(Array.from(buttons, button => [categorySlug(button.dataset.filter), button.dataset.filter]));
+    categoryFromSlug.set("landscaping", "landscaping");
+    const matchesFilter = item => activeFilter === "all" ||
+      (activeFilter === "landscaping" ? item.folders.some(folder => ["Parks","Pools"].includes(folder)) : item.folders.includes(activeFilter));
+    function syncFilterButtons(){
+      buttons.forEach(button => button.classList.toggle("active", activeFilter === "landscaping" ? ["Parks","Pools"].includes(button.dataset.filter) : button.dataset.filter === activeFilter));
+    }
 function formatCategory(category){
   const map = {
     "Residential Elevations": "House Elevations",
@@ -7128,7 +7136,7 @@ function formatCategory(category){
       const keyword = searchInput.value.trim().toLowerCase();
 
       const filtered = portfolioItems.filter(item => {
-        const matchesCategory = activeFilter === "all" || item.folders.includes(activeFilter);
+        const matchesCategory = matchesFilter(item);
 
         const textPool = [
           item.title,
@@ -7155,10 +7163,12 @@ function formatCategory(category){
         buttons.forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
         activeFilter = btn.dataset.filter;
+        if (new URLSearchParams(location.search).has("q")) searchInput.value = "";
         const url = new URL(location.href);
-        if (activeFilter === "Residential Elevations") url.searchParams.set("category", "residential");
+        if (activeFilter !== "all") url.searchParams.set("category", categorySlug(activeFilter));
         else url.searchParams.delete("category");
-        if (url.hash === "#residential-projects") url.hash = "";
+        url.searchParams.delete("q");
+        if (url.hash === "#residential-projects" || url.hash === "#portfolioGrid") url.hash = "";
         history.replaceState(null, "", url);
         filterAndSearch();
       });
@@ -7187,11 +7197,17 @@ function formatCategory(category){
       }
     });
 
-    if (new URLSearchParams(location.search).get("category") === "residential") {
-      activeFilter = "Residential Elevations";
-      buttons.forEach(button => button.classList.toggle("active", button.dataset.filter === activeFilter));
+    const initialParams = new URLSearchParams(location.search);
+    const requestedCategory = initialParams.get("category");
+    if (requestedCategory && categoryFromSlug.has(requestedCategory)) {
+      activeFilter = categoryFromSlug.get(requestedCategory);
+      syncFilterButtons();
+      searchInput.value = initialParams.get("q") || "";
     }
     filterAndSearch();
+    if (requestedCategory && location.hash === "#portfolioGrid") {
+      requestAnimationFrame(() => portfolioGrid.scrollIntoView({block:"start"}));
+    }
   </script>
 </body>
 </html>
