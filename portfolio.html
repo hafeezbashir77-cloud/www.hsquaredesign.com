@@ -336,6 +336,35 @@
       font-size:14px;
     }
 
+    .filter-group{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      width:100%;
+      align-items:center;
+    }
+
+    .filter-primary{
+      padding-bottom:12px;
+      border-bottom:1px solid var(--soft-line);
+    }
+
+    .filter button.featured-category{
+      padding:12px 19px;
+      border-color:rgba(198,167,122,.68);
+      background:rgba(198,167,122,.13);
+      color:#f1e2c8;
+      font-size:15px;
+      font-weight:700;
+    }
+
+    .filter-secondary button{
+      font-size:13px;
+      padding:9px 15px;
+    }
+
+    .filter button.featured-category:hover,
+    .filter button.featured-category.active,
     .filter button:hover,
     .filter button.active{
       background:var(--accent);
@@ -648,30 +677,34 @@
       </div>
 
       <div class="filter" id="filterButtons">
-        <button class="active" data-filter="all">All</button>
-        <button data-filter="Apartments">Apartments</button>
-        <button data-filter="Bathroom Interiors">Bathroom Interiors</button>
-        <button data-filter="Classic Interiors">Classic Interiors</button>
-        <button data-filter="Commercial Elevations">Commercial Elevations</button>
-        <button data-filter="Commercial Interiors">Commercial Interiors</button>
-        <button data-filter="Education">Education</button>
-        <button data-filter="Farmhouses">Farmhouses</button>
-        <button data-filter="Feature Walls">Feature Walls</button>
-        <button data-filter="Hospitals">Hospitals</button>
-        <button data-filter="House Interiors">House Interiors</button>
-        <button data-filter="Interiors">Interiors</button>
-        <button data-filter="Islamic Centers">Islamic Centers</button>
-        <button data-filter="Kitchen Interiors">Kitchen Interiors</button>
-        <button data-filter="Lounge Interiors">Lounge Interiors</button>
-        <button data-filter="Marquee">Marquee</button>
-        <button data-filter="Masjids">Masjids</button>
-        <button data-filter="Monuments">Monuments</button>
-        <button data-filter="Office Elevations">Office Elevations</button>
-        <button data-filter="Office Interiors">Office Interiors</button>
-        <button data-filter="Parks">Parks</button>
-        <button data-filter="Pools">Pools</button>
-        <button data-filter="Residential Elevations">House Elevations</button>
-        <button data-filter="Society Gates">Society Gates</button>
+        <div class="filter-group filter-primary" role="group" aria-label="Main project categories">
+          <button class="active" data-filter="all">All</button>
+          <button class="featured-category" data-filter="Residential Elevations">House Elevations</button>
+          <button class="featured-category" data-filter="House Interiors">House Interiors</button>
+          <button class="featured-category" data-filter="Commercial Elevations">Commercial Elevations</button>
+          <button class="featured-category" data-filter="Commercial Interiors">Commercial Interiors</button>
+          <button class="featured-category" data-filter="Office Elevations">Office Elevations</button>
+          <button class="featured-category" data-filter="Office Interiors">Office Interiors</button>
+          <button class="featured-category" data-filter="Masjids">Masjids</button>
+          <button class="featured-category" data-filter="Society Gates">Society Gates</button>
+        </div>
+        <div class="filter-group filter-secondary" role="group" aria-label="Other project categories">
+          <button data-filter="Apartments">Apartments</button>
+          <button data-filter="Bathroom Interiors">Bathroom Interiors</button>
+          <button data-filter="Classic Interiors">Classic Interiors</button>
+          <button data-filter="Education">Education</button>
+          <button data-filter="Farmhouses">Farmhouses</button>
+          <button data-filter="Feature Walls">Feature Walls</button>
+          <button data-filter="Hospitals">Hospitals</button>
+          <button data-filter="Interiors">Interiors</button>
+          <button data-filter="Islamic Centers">Islamic Centers</button>
+          <button data-filter="Kitchen Interiors">Kitchen Interiors</button>
+          <button data-filter="Lounge Interiors">Lounge Interiors</button>
+          <button data-filter="Marquee">Marquee</button>
+          <button data-filter="Monuments">Monuments</button>
+          <button data-filter="Parks">Parks</button>
+          <button data-filter="Pools">Pools</button>
+        </div>
       </div>
     </div>
   </div>
