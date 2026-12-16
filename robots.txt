@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.hsquaredesign.pk/sitemap.xml
-Sitemap: https://www.hsquaredesign.pk/image-sitemap.xml
+Sitemap: https://www.hsdesign.pk/sitemap.xml
+Sitemap: https://www.hsdesign.pk/image-sitemap.xml
