@@ -546,7 +546,14 @@ scroll-behavior:smooth;
     #pricing .other-fees{max-width:65rem;margin:1rem auto 0}
     @media(max-width:640px){#pricing .package-grid{grid-template-columns:1fr;gap:1.25rem}#pricing th,#pricing td{font-size:.9rem;padding:.7rem .1rem}#pricing .package-card,#pricing .other-fees{padding:20px}}
       .menu-panel{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto}
-</style>
+.boq-fees{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:1.5rem 0}
+    .boq-fees caption{text-align:left;font-size:1.15rem;font-weight:600;padding-bottom:.6rem}
+    .boq-fees th,.boq-fees td{padding:.8rem .15rem;border-bottom:1px solid var(--soft-line);text-align:right}
+    .boq-fees thead th{color:var(--accent-text);vertical-align:bottom}
+    .boq-fees th:first-child{text-align:left;white-space:nowrap}
+    .boq-fees tbody th{font-weight:400}
+    @media(max-width:640px){#cost-estimation-boq .service-copy{padding:20px 12px}.boq-fees{font-size:clamp(.8rem,3.6vw,.95rem);table-layout:fixed}.boq-fees th:first-child{width:27%}.boq-fees th,.boq-fees td{padding:.7rem .1rem}}
+  </style>
 <link rel="icon" type="image/webp" href="/web-images/logo-3673e733c01101-320.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://www.hsdesign.pk/services.html#page","url":"https://www.hsdesign.pk/services.html","name":"Services","isPartOf":{"@id":"https://www.hsdesign.pk/#website"},"about":{"@id":"https://www.hsdesign.pk/#business"}}</script>
 </head>
 <body>
@@ -804,12 +811,24 @@ scroll-behavior:smooth;
     <section class="container" id="cost-estimation-boq" aria-labelledby="boq-heading" style="padding:0 0 48px;scroll-margin-top:7rem">
       <div class="service-copy">
         <h2 id="boq-heading" style="max-width:none">Cost Estimation / BOQ</h2>
-        <p>How much concrete goes into your slabs? What quantity of brickwork should a contractor price? Once you approve your layout and the structural drawings are ready, we measure the work shown on those drawings to prepare your grey structure Bill of Quantities (BOQ).</p>
+        <p>We prepare a Bill of Quantities (BOQ) from your approved layout and structure drawings. The table shows the preparation fees for Grey Structure BOQ and Complete BOQ.</p>
+        <table class="boq-fees">
+          <caption>Residential BOQ Fees (PKR)</caption>
+          <thead><tr><th scope="col">Plot Size</th><th scope="col">Grey Structure BOQ</th><th scope="col">Complete BOQ</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">3 Marla</th><td>5,000</td><td>10,000</td></tr>
+            <tr><th scope="row">5 Marla</th><td>8,500</td><td>17,000</td></tr>
+            <tr><th scope="row">8 Marla</th><td>12,000</td><td>24,000</td></tr>
+            <tr><th scope="row">10 Marla</th><td>15,000</td><td>30,000</td></tr>
+            <tr><th scope="row">14 Marla</th><td>18,500</td><td>37,000</td></tr>
+            <tr><th scope="row">1 Kanal</th><td>22,500</td><td>45,000</td></tr>
+          </tbody>
+        </table>
         <div class="service-points">
           <div><strong>Work measured</strong><br>The breakdown covers the agreed items, such as excavation, foundations, reinforced concrete, steel reinforcement and brickwork, grouped by stage.</div>
           <div><strong>Costs explained</strong><br>Each item shows its unit, measured quantity, estimated rate and amount. Stage totals help you plan spending and compare contractor quotations on the same quantities.</div>
         </div>
-        <p>The estimate uses rates for your project location at the time of preparation. A revised layout, structural specification or supplier rate can change the total. Finishes such as tiles, paint and cabinetry can be priced under a separate scope.</p>
+        <p>The estimate uses rates for your project location at the time of preparation. A revised layout, structural specification or supplier rate can change the total. The fees above cover preparation of the estimate only.</p>
         <a class="service-link" href="contact.html">Discuss your BOQ</a>
       </div>
     </section>
