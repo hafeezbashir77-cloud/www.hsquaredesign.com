@@ -8,12 +8,12 @@
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://www.hsdesign.pk/portfolio.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="H-Square Design" />
-  <meta property="og:title" content="House Elevations &amp; Interior Design Portfolio | H-Square Design" />
-  <meta property="og:description" content="Explore H-Square Design's portfolio of residential house elevations, commercial buildings, offices, interiors, mosques, landscape and town planning projects." />
-  <meta property="og:url" content="https://www.hsdesign.pk/portfolio.html" />
-  <meta property="og:image" content="https://www.hsdesign.pk/web-images/masjids-masjid-elevation-hero-1536.webp" />
-  <meta name="twitter:card" content="summary_large_image" />
+  
+  
+  
+  
+  
+  
 
   <style>
     :root{
@@ -618,6 +618,22 @@
     .menu-panel{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto}
 </style>
 <link rel="icon" type="image/webp" href="/web-images/h-square-design-logo-320.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://www.hsdesign.pk/portfolio.html#page","url":"https://www.hsdesign.pk/portfolio.html","name":"Portfolio","isPartOf":{"@id":"https://www.hsdesign.pk/#website"},"about":{"@id":"https://www.hsdesign.pk/#business"}}</script>
+<meta property="og:url" content="https://www.hsdesign.pk/portfolio.html">
+<meta property="og:title" content="House Elevations &amp; Interior Design Portfolio | H-Square Design">
+<meta property="og:description" content="Explore H-Square Design's portfolio of residential house elevations, commercial buildings, offices, interiors, mosques, landscape and town planning projects.">
+<meta property="og:site_name" content="H-Square Design">
+<meta property="og:locale" content="en_PK">
+<meta property="og:image" content="https://www.hsdesign.pk/social/house.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Contemporary house elevation with a screened entrance and car porch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="House Elevations &amp; Interior Design Portfolio | H-Square Design">
+<meta name="twitter:description" content="Explore H-Square Design's portfolio of residential house elevations, commercial buildings, offices, interiors, mosques, landscape and town planning projects.">
+<meta name="twitter:image" content="https://www.hsdesign.pk/social/house.jpg">
+<meta name="twitter:image:alt" content="Contemporary house elevation with a screened entrance and car porch">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="694">
+<link rel="stylesheet" href="/social/share.css"><script defer src="/social/share.js"></script>
 </head>
 <body>
 
@@ -726,7 +742,8 @@
     </div>
   </section>
 
-  <footer>
+  <div class="hs-share" role="group" aria-label="Share this page"><span>Share this page</span><a class="hs-pin" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fwww.hsdesign.pk%2Fportfolio.html&amp;media=https%3A%2F%2Fwww.hsdesign.pk%2Fsocial%2Fhouse.jpg&amp;description=Explore%20H-Square%20Design's%20portfolio%20of%20residential%20house%20elevations%2C%20commercial%20buildings%2C%20offices%2C%20interiors%2C%20mosques%2C%20landscape%20and%20town%20planning%20projects." target="_blank" rel="noopener noreferrer">Save to Pinterest</a><a class="" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.hsdesign.pk%2Fportfolio.html" target="_blank" rel="noopener noreferrer">Facebook</a><a class="" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.hsdesign.pk%2Fportfolio.html" target="_blank" rel="noopener noreferrer">LinkedIn</a><button type="button" data-copy title="Copy a caption and link for Instagram or Behance">Copy caption + link</button><button type="button" data-native hidden>Share…</button><a class="hs-follow" href="https://www.facebook.com/hsquaredesignpk/" target="_blank" rel="noopener noreferrer">Follow on Facebook ↗</a></div>
+<footer>
     <div class="container">
       © 2026 H Square Design
       <nav aria-label="Design services" style="margin-top:12px;line-height:2"><a href="residential-architecture.html">Residential Projects</a> · <a href="commercial-architecture.html">Commercial Projects</a> · <a href="interior-design-lahore.html">Interior Design</a> · <a href="architectural-working-drawings.html">Architectural Working Drawings</a> · <a href="town-planning.html">Town Planning</a> · <a href="3d-architectural-visualization.html">3D Architectural Visualization</a></nav>
@@ -735,7 +752,7 @@
 
   <div class="viewer" id="viewer">
     <button class="viewer-close" id="viewerClose" aria-label="Close image">×</button>
-    <img alt="" id="viewerImage">
+    <img alt="" id="viewerImage"><div class="hs-actions"><a class="hs-pin" target="_blank" rel="noopener noreferrer">Save to Pinterest</a><button type="button" class="hs-copy">Copy design link</button></div>
   </div>
 
   <script>
@@ -7123,6 +7140,9 @@ function formatCategory(category){
 
       const image = card.querySelector("img");
       image.alt = item.alt || item.title;
+      image.dataset.pinMedia = new URL(item.image,location.href).href;
+      image.dataset.pinDescription = image.alt + " | H-Square Design, Lahore, Pakistan";
+      image.dataset.pinUrl = "https://www.hsdesign.pk/portfolio.html#design=" + encodeURIComponent(image.dataset.pinMedia.split("/").pop());
       card.tabIndex = 0;
       card.setAttribute("role","button");
       card.setAttribute("aria-label", "View " + image.alt);

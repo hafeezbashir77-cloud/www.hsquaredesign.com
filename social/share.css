@@ -1,0 +1,9 @@
+.hs-share,.hs-actions{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:8px;font:14px/1.4 Arial,sans-serif;color:#eee;background:#101010;padding:22px 14px;border-top:1px solid #40372e}
+.hs-share a,.hs-share button,.hs-actions a,.hs-actions button{font:inherit;text-decoration:none;color:#f8f3ec;background:#1c1b19;border:1px solid #574c40;border-radius:22px;padding:9px 14px;cursor:pointer;min-height:40px;margin:0;width:auto}
+.hs-share a:hover,.hs-share button:hover,.hs-actions a:hover,.hs-actions button:hover{border-color:#caab79;color:white}
+.hs-share .hs-pin,.hs-actions .hs-pin{background:#bc0022;color:white;border-color:#bc0022}
+.hs-share .hs-follow{color:#e1bf88;border-color:transparent;background:none}
+.hs-actions{position:absolute;bottom:0;left:0;right:0;z-index:2;padding:10px 4px max(10px,env(safe-area-inset-bottom));border:none;background:#080808}
+#viewer img{max-height:calc(100dvh - 152px)}
+.hs-share [hidden]{display:none}
+@media(max-width:480px){.hs-share{font-size:13px}.hs-share a,.hs-share button{padding:10px}.hs-share span{width:100%;text-align:center}}
