@@ -20,6 +20,7 @@ jobs:
           import urllib.request
           import urllib.error
           import urllib.parse
+          import time
           import xml.etree.ElementTree as ET
           from collections import Counter
 
@@ -42,7 +43,7 @@ jobs:
           assert len(urls) >= 17 and len(unique) >= 900, 'Updated image sitemap is not live'
           assert all(urllib.parse.urlparse(u).netloc == 'www.hsdesign.pk' for u in unique)
 
-          def check_image(url):
+          def check_image_once(url):
               try:
                   try:
                       with request(url, 'HEAD') as r:
@@ -56,6 +57,14 @@ jobs:
                   return (url, ok, status, mime)
               except Exception as e:
                   return (url, False, getattr(e, 'code', 'error'), str(e))
+
+          def check_image(url):
+              result = check_image_once(url)
+              if result[2] in (502, 503, 504):
+                  print('Transient HTTP %s for %s; retrying once' % (result[2], url), flush=True)
+                  time.sleep(3)
+                  result = check_image_once(url)
+              return result
 
           with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
               results = list(pool.map(check_image, unique))
@@ -78,6 +87,33 @@ jobs:
               except Exception as e: page_failures.append((url, str(e)))
           print('PAGE URL RESULTS: passed=%s failed=%s total=%s' % (len(pages)-len(page_failures), len(page_failures), len(pages)))
           for item in page_failures: print('FAILED PAGE:', item)
-          if failures or page_failures:
+          with request(BASE + '3d-animation/walkthrough.mp4', 'HEAD') as r:
+              print('VIDEO FILE:', r.status, r.headers.get('Content-Type', ''))
+              video_ok = r.status == 200 and r.headers.get('Content-Type', '').startswith('video/')
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+          no_redirect = urllib.request.build_opener(NoRedirect)
+          redirect_results = []
+          for old_host in ('hsquaredesign.pk', 'www.hsquaredesign.pk'):
+              for path in ('/', '/services.html', '/portfolio.html?ref=check'):
+                  old_url = 'https://' + old_host + path
+                  try:
+                      with no_redirect.open(urllib.request.Request(old_url, method='HEAD', headers={'User-Agent': UA}), timeout=18) as r:
+                          first, loc = r.status, r.headers.get('Location', '')
+                  except urllib.error.HTTPError as e:
+                      first, loc = e.code, e.headers.get('Location', '')
+                  except Exception as e:
+                      first, loc = 'error', str(e)
+                  try:
+                      with request(old_url, 'HEAD') as r:
+                          final_status, final_url = r.status, r.url
+                  except Exception as e:
+                      final_status, final_url = 'error', str(e)
+                  ok = first == 301 and final_status == 200 and final_url == BASE.rstrip('/') + path
+                  redirect_results.append(ok)
+                  print('REDIRECT:', old_url, first, loc, final_status, final_url, 'PASS' if ok else 'CHECK')
+          print('REDIRECT RESULTS: passed=%s total=%s' % (sum(redirect_results), len(redirect_results)))
+          if failures or page_failures or not video_ok or not all(redirect_results):
               raise SystemExit(1)
           PY
