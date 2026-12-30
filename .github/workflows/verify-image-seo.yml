@@ -1,0 +1,83 @@
+name: Verify live image SEO
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-image-seo.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check public sitemap URLs and image response types
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures
+          import urllib.request
+          import urllib.error
+          import urllib.parse
+          import xml.etree.ElementTree as ET
+          from collections import Counter
+
+          BASE = 'https://www.hsdesign.pk/'
+          UA = 'H-Square-Design-SEO-Validation/1.0'
+          NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9', 'i': 'http://www.google.com/schemas/sitemap-image/1.1'}
+
+          def request(url, method='GET', extra=None):
+              headers = {'User-Agent': UA}
+              headers.update(extra or {})
+              return urllib.request.urlopen(urllib.request.Request(url, method=method, headers=headers), timeout=18)
+
+          with request(BASE + 'image-sitemap.xml') as r:
+              root = ET.fromstring(r.read())
+              print('Image sitemap HTTP status:', r.status)
+          urls = root.findall('s:url', NS)
+          images = [el.text.strip() for el in root.findall('.//i:loc', NS)]
+          unique = sorted(set(images))
+          print('IMAGE SITEMAP: pages=%s references=%s unique=%s' % (len(urls), len(images), len(unique)), flush=True)
+          assert len(urls) >= 17 and len(unique) >= 900, 'Updated image sitemap is not live'
+          assert all(urllib.parse.urlparse(u).netloc == 'www.hsdesign.pk' for u in unique)
+
+          def check_image(url):
+              try:
+                  try:
+                      with request(url, 'HEAD') as r:
+                          status, mime, final = r.status, r.headers.get('Content-Type', ''), r.url
+                  except urllib.error.HTTPError as e:
+                      if e.code not in (405, 501):
+                          raise
+                      with request(url, 'GET', {'Range':'bytes=0-31'}) as r:
+                          status, mime, final = r.status, r.headers.get('Content-Type', ''), r.url
+                  ok = status in (200, 206) and mime.lower().startswith('image/') and urllib.parse.urlparse(final).netloc == 'www.hsdesign.pk'
+                  return (url, ok, status, mime)
+              except Exception as e:
+                  return (url, False, getattr(e, 'code', 'error'), str(e))
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              results = list(pool.map(check_image, unique))
+          failures = [x for x in results if not x[1]]
+          print('HTTP IMAGE RESULTS: passed=%s failed=%s total=%s' % (len(results)-len(failures), len(failures), len(results)))
+          print('HTTP STATUS COUNTS:', dict(Counter(str(x[2]) for x in results)))
+          for item in failures:
+              print('FAILED:', item)
+
+          with request(BASE + 'sitemap.xml') as r:
+              page_root = ET.fromstring(r.read())
+          pages = [el.text.strip() for el in page_root.findall('s:url/s:loc', NS)]
+          print('MAIN SITEMAP:', len(pages), 'pages')
+          page_failures = []
+          for url in pages:
+              try:
+                  with request(url, 'HEAD') as r:
+                      ok = r.status == 200 and urllib.parse.urlparse(r.url).netloc == 'www.hsdesign.pk'
+                      if not ok: page_failures.append((url, r.status, r.url))
+              except Exception as e: page_failures.append((url, str(e)))
+          print('PAGE URL RESULTS: passed=%s failed=%s total=%s' % (len(pages)-len(page_failures), len(page_failures), len(pages)))
+          for item in page_failures: print('FAILED PAGE:', item)
+          if failures or page_failures:
+              raise SystemExit(1)
+          PY
