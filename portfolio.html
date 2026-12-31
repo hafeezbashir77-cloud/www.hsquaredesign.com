@@ -633,7 +633,7 @@
 <meta name="twitter:image:alt" content="Contemporary house elevation with a screened entrance and car porch">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="694">
-<link rel="stylesheet" href="/social/share.css"><script defer src="/social/share.js"></script>
+<link rel="stylesheet" href="/social/share.css"><script defer src="/social/share.js?v=hs-pin1"></script>
 </head>
 <body>
 
@@ -7140,15 +7140,17 @@ function formatCategory(category){
 
       const image = card.querySelector("img");
       image.alt = item.alt || item.title;
-      image.dataset.pinMedia = new URL(item.image,location.href).href;
+      image.dataset.originalMedia = new URL(item.image,location.href).href;
+      image.dataset.pinMedia = "https://www.hsdesign.pk/social/pins/hs-" + portfolioItems.indexOf(item) + ".jpg";
       image.dataset.pinDescription = image.alt + " | H-Square Design, Lahore, Pakistan";
-      image.dataset.pinUrl = "https://www.hsdesign.pk/portfolio.html?project=" + portfolioItems.indexOf(item) + "#design=" + encodeURIComponent(image.dataset.pinMedia.split("/").pop());
+      image.dataset.pinUrl = "https://www.hsdesign.pk/portfolio.html?project=" + portfolioItems.indexOf(item) + "#design=" + encodeURIComponent(image.dataset.originalMedia.split("/").pop());
       card.tabIndex = 0;
       card.setAttribute("role","button");
       card.setAttribute("aria-label", "View " + image.alt);
       card.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && !e.defaultPrevented) { e.preventDefault(); card.click(); } });
 
       const openViewer = () => {
+        viewerImage.dataset.pinMedia = image.dataset.pinMedia;
         viewerImage.dataset.pinUrl = image.dataset.pinUrl;
         viewerImage.dataset.pinDescription = image.dataset.pinDescription;
         viewerImage.src = item.image;
