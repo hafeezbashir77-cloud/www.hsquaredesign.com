@@ -16,14 +16,16 @@ if(!viewer)return;
 const img=document.getElementById('viewerImage'),save=viewer.querySelector('.hs-pin'),link=viewer.querySelector('.hs-copy');
 const update=()=>{
  if(!img.getAttribute('src'))return;
- const url=base+'#design='+encodeURIComponent(img.src.split('/').pop());
- save.href=pin(url,img.src,img.alt+' | H-Square Design, Lahore, Pakistan');
+ const url=img.dataset.pinUrl||base+'#design='+encodeURIComponent(img.src.split('/').pop());
+ save.href=pin(url,img.src,img.dataset.pinDescription||img.alt+' | H-Square Design, Lahore, Pakistan');
  link.onclick=()=>copy(link,url);
 };
 new MutationObserver(update).observe(img,{attributes:true,attributeFilter:['src','alt']});
 function openPin(){
- if(!location.hash.startsWith('#design='))return;
- const card=[...document.querySelectorAll('.card img[data-pin-media]')].find(el=>'#design='+encodeURIComponent(el.dataset.pinMedia.split('/').pop())===location.hash);
+ const id=new URLSearchParams(location.search).get('project');
+ const target=location.hash.startsWith('#design=')?location.hash:(/^\d+$/.test(id||'')?document.querySelector('.card img[data-pin-url*="?project='+id+'#"]')?.dataset.pinUrl.match(/#design=.+$/)?.[0]:null);
+ if(!target)return;
+ const card=[...document.querySelectorAll('.card img[data-pin-media]')].find(el=>'#design='+encodeURIComponent(el.dataset.pinMedia.split('/').pop())===target);
  if(card)card.closest('.card').click();
 }
 openPin();update();window.addEventListener('hashchange',openPin);
