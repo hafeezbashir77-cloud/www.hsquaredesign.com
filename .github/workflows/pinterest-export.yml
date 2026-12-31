@@ -1,0 +1,45 @@
+name: Export H-Square Pinterest images
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pinterest-export.yml']
+permissions:
+  contents: write
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make separate social copies of the portfolio
+        shell: bash
+        run: |
+          set -euo pipefail
+          command -v convert || (sudo apt-get update && sudo apt-get install -y imagemagick)
+          mkdir -p social/pins
+          export MAGICK_THREAD_LIMIT=2
+          node <<'JS'
+          const fs=require('fs'),run=(...args)=>require('child_process').execFileSync('convert',args,{encoding:'utf8'});
+          const items=JSON.parse(fs.readFileSync('portfolio.html','utf8').split('const portfolioItems = ')[1].split('];')[0]+']');
+          if(items.length!==438)throw Error('Check portfolio before export');
+          for (let [i,item] of items.entries()){
+            const src=decodeURI(item.image);
+            if(!src.startsWith('./')||src.includes('..')||!(/\.(jpe?g|webp|png)$/i.test(src)))throw Error(src);
+            const dest='social/pins/hs-'+i+'.jpg';
+            const [w,h]=run(src,'-auto-orient','-resize','1600x1600>','-format','%w %h','info:').split(' ').map(Number);
+            const height=Math.round(Math.min(w*.154,h*.205));
+            run(src,'-auto-orient','-colorspace','sRGB','-resize','1600x1600>','-background','white','-alpha','remove','-alpha','off',
+                '(','social/hs-watermark-mask.png','-resize','x'+height,'-alpha','copy','-channel','RGB','-evaluate','set','100%','+channel','-channel','A','-evaluate','multiply','0.39','+channel',')',
+                '-gravity','center','-compose','over','-composite','-strip','-sampling-factor','4:2:0','-quality','86',dest);
+            if(!fs.statSync(dest).size)throw Error(dest);
+            if(i%25===0)console.log(i,w,h);
+          }
+          JS
+          du -sh social/pins
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- social/pins/hs-*.jpg
+          git diff --cached --quiet && exit 0
+          git commit -m "Export 438 center-watermarked Pinterest copies without altering portfolio originals"
+          git push origin HEAD:main
